@@ -122,3 +122,36 @@ end
 ```
 
 ### Using Ajax
+
+Currently, the project uses two type of ajax calling, that is ``` remote form ``` and ``` normal ajax call ```
+
+* Remote form
+
+You can read more about it via [this url](http://edgeguides.rubyonrails.org/working_with_javascript_in_rails.html#built-in-helpers)
+
+Basically, in the project, I have a ``` form_tag "#", remote: true ```, a ``` hidden_field ``` insides it, and a button on which when we click, we will submit the form. For example
+
+```
+<%= form_tag(books_like_path, remote: true) do %>
+    <%= hidden_field_tag :book_id, book.id %>
+    <a book-id="<%= book.id %>"
+       class="book-like-btn">
+    </a>
+<% end %>
+```
+
+and a javascript file to bind action click on the button
+
+```
+$(document).on('click', '.btn-book-like', function () {
+    $(this).parent().submit();
+    $(this).toggleClass('active');
+});
+```
+
+Another one thing to remember is we will need to add a ``` .js.erb ``` file in the corresponding views folder, which match the action. When we submit the form, it will call this file. For example, we can ``` toggle ``` class of the button if success
+
+```
+# app/views/books/like.js.erb
+$('a[book-id="<%= "#{@book.id}" %>"]').toggleClass('like-btn-active');
+```
