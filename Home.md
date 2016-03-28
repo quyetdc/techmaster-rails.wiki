@@ -1,4 +1,4 @@
-## Welcome to the bookstore-2016 wiki!
+# Welcome to the bookstore-2016 wiki!
 
 * [Description](# Description)
 * [Installation](# Installation)
@@ -6,8 +6,8 @@
 * [Send mail using Sendgrid](# Sending email using Sendgrid)
 * [Using Ajax](#Using Ajax)
 
-### DESCRIPTION
-### INSTALLATION
-### AUTO COMPLETE SEARCH
-### SENDING EMAIL USING SENDGRID
-### USING AJAX
+### Description
+### Installation
+### Auto Complete Search
+### Sending Email Using Sendgrid
+### Using Ajax
