@@ -1,10 +1,10 @@
 # Welcome to the bookstore-2016 wiki!
 
-* [Description](# Description)
-* [Installation](# Installation)
-* [Auto complete search](# Auto complete search)
-* [Send mail using Sendgrid](# Sending email using Sendgrid)
-* [Using Ajax](#Using Ajax)
+* [Description](#user-content-description)
+* [Installation](#user-content-installation)
+* [Auto complete search](#user-content-auto-complete-search)
+* [Send mail using Sendgrid](#user-content-sending-email-using-sendgrid)
+* [Using Ajax](#user-content-using-ajax)
 
 ### Description
 ### Installation
