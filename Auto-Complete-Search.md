@@ -1,5 +1,5 @@
 
-### Auto Complete Search
+#### 1. Autocomplete search using ``` searchkick ``` and ``` typeahead js ```
 
 - Install Elastichsearch by downloading zip file, unzip, cd to elasticsearch directory and run ```bin/elasticsearch -d```
 
