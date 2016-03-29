@@ -16,7 +16,7 @@ and many more ...
 
 ### Technical Notes
 
-* [Auto complete search](/quyetdc/bookstore-2016/wiki/Auto-Complete-Search)
-* [Send mail using Sendgrid](/quyetdc/bookstore-2016/wiki/Sending-Email)
-* [Using Ajax](/quyetdc/bookstore-2016/wiki/Using-Ajax)
-* [Validation](/quyetdc/bookstore-2016/wiki/Validation)
+* [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
+* [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
+* [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
+* [Validation](/quyetdc/techmaster-rails/wiki/Validation)
