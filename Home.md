@@ -5,7 +5,7 @@
 * [Auto complete search](#user-content-auto-complete-search)
 * [Send mail using Sendgrid](#user-content-sending-email-using-sendgrid)
 * [Using Ajax](#user-content-using-ajax)
-* [Custom Validation](#user-content-validation)
+* [Validation](#user-content-validations)
 
 ### Description
 
