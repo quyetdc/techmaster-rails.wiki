@@ -155,3 +155,43 @@ Another one thing to remember is we will need to add a ``` .js.erb ``` file in t
 # app/views/books/like.js.erb
 $('a[book-id="<%= "#{@book.id}" %>"]').toggleClass('like-btn-active');
 ```
+
+* Ajax call
+
+ * Return JSON in controller:
+Normally, I often use ajax call with datatype is json to our server. In order to create JSON response to a request, we can specify using ```respond_to``` like below
+
+```
+    respond_to do |format|
+      format.js
+      format.html
+      format.json { render json: { status: :ok } }
+    end
+```
+ * Call controller action using ajax
+Now, we are able to create an ajax call to our server using ajax. We can place it in our separate js file so we don't need to confuse in the view file
+
+```
+ready = ->
+  if $("#book-show-add-to-wishlist").length > 0
+    $("#book-show-add-to-wishlist").click( ->
+      $.ajax({
+        url: "//" + location.host + "/books/like"
+        method: "POST",
+        data: {
+          book_id : $(this).attr('book-id')
+        },
+        dataType: "json",
+        success: (data) ->
+          console.log('success');
+          $("#book-show-add-to-wishlist").toggleClass('like-btn-active');
+        ,
+        error: (jqXHR, textStatus) ->
+          alert( "Request failed: " + textStatus )
+      })
+    )
+
+$(document).ready(ready)
+$(document).on('page:load', ready)
+```
+
