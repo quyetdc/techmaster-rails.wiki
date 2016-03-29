@@ -125,7 +125,7 @@ end
 
 Currently, the project uses two type of ajax calling, that is ``` remote form ``` and ``` normal ajax call ```
 
-* Remote form
+* **Remote form**
 
 You can read more about it via [this url](http://edgeguides.rubyonrails.org/working_with_javascript_in_rails.html#built-in-helpers)
 
@@ -156,9 +156,9 @@ Another one thing to remember is we will need to add a ``` .js.erb ``` file in t
 $('a[book-id="<%= "#{@book.id}" %>"]').toggleClass('like-btn-active');
 ```
 
-* Ajax call
+* **Ajax call**
 
- * Return JSON in controller:
+_Return JSON in controller:_
 Normally, I often use ajax call with datatype is json to our server. In order to create JSON response to a request, we can specify using ```respond_to``` like below
 
 ```
@@ -168,7 +168,7 @@ Normally, I often use ajax call with datatype is json to our server. In order to
       format.json { render json: { status: :ok } }
     end
 ```
- * Call controller action using ajax
+_Call controller action using ajax:_
 Now, we are able to create an ajax call to our server using ajax. We can place it in our separate js file so we don't need to confuse in the view file
 
 ```
