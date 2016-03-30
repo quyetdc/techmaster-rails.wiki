@@ -14,7 +14,7 @@
 
 ```
 class Book < ActiveRecord::Base
-  searchkick
+    searchkick match: :word_start, searchable: [:name]
 end
 ```
 ```
