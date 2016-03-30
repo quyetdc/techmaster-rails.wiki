@@ -20,3 +20,4 @@ and many more ...
 * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
 * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
 * [Validation](/quyetdc/techmaster-rails/wiki/Validation)
+* [Annotate models](/quyetdc/techmaster-rails/wiki/Annotate-models)
