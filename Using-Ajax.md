@@ -74,7 +74,8 @@ $(document).on('page:load', ready)
 
 ```
 # Javascript
-$.ajax({
+$("#js-btn-add-to-wishlist").click(function(){
+      $.ajax({
           url: "//" + location.host + "/collections",
           method: "POST",
           data: {
@@ -89,4 +90,5 @@ $.ajax({
               return alert("Request failed: " + textStatus);
           }
       });
+  })
 ```
