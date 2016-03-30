@@ -11,6 +11,12 @@
 
 - You should reindex your search model in Elasticsearch by this command
 
+
+```
+class Book < ActiveRecord::Base
+  searchkick
+end
+```
 ```
  rake searchkick:reindex CLASS=Book
 ```
