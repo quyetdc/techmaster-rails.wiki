@@ -87,7 +87,7 @@ Sample html file
           <h2>Search<br> Your Books</h2>
         </div>
 
-        <%= form_tag books_search_path do %>
+        <%= form_tag search_book_path do %>
             <div class="col-md-8">
 
               <%= text_field_tag :query, params[:query], class: "form-control", id: "book_search", autocomplete: "off", placeholder: 'Enter Your Book Title' %>
@@ -113,7 +113,7 @@ Sample html file
         hint: null,
         highlight: null,
         limit: 10,
-        remote: "/books/autocomplete?query=%QUERY"
+        remote: "/books/auto_complete?query=%QUERY"
     });
 </script>
 
