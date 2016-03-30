@@ -48,6 +48,7 @@ _Call controller action using ajax:_
 Now, we are able to create an ajax call to our server using ajax. We can place it in our separate js file so we don't need to confuse in the view file
 
 ```
+# Coffee script
 ready = ->
   if $("#book-show-add-to-wishlist").length > 0
     $("#book-show-add-to-wishlist").click( ->
@@ -69,4 +70,23 @@ ready = ->
 
 $(document).ready(ready)
 $(document).on('page:load', ready)
+```
+
+```
+# Javascript
+$.ajax({
+          url: "//" + location.host + "/collections",
+          method: "POST",
+          data: {
+              book_id: $(this).attr('book-id')
+          },
+          dataType: "json",
+          success: function(data) {
+              console.log('success');
+              return $("#js-btn-add-to-wishlist").toggleClass('like-btn-active');
+          },
+          error: function(jqXHR, textStatus) {
+              return alert("Request failed: " + textStatus);
+          }
+      });
 ```
