@@ -21,4 +21,4 @@ and many more ...
 * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
 * [Validation](/quyetdc/techmaster-rails/wiki/Validation)
 * [Annotate models](/quyetdc/techmaster-rails/wiki/Annotate-models)
-* [Annotate models](/quyetdc/techmaster-rails/wiki/Add-template-to-a-Rails-Application)
+* [Add template to Rails application](/quyetdc/techmaster-rails/wiki/Add-template-to-a-Rails-Application)
