@@ -7,7 +7,7 @@ This project is a basic bookstore with a template added in it. It is opensource 
 ### Installation
 This project use 
 * Rails 4.x
-* Ruby 2.x
+* Ruby >= 2.2.3
 * Mysql
 * Elastic Search
 * Sendgrid for sending email
