@@ -9,8 +9,8 @@ This project use
 * Rails 4.x
 * Ruby >= 2.2.3
 * Mysql
-* Elastic Search
-* Sendgrid for sending email
+* Elastic Search (You need to install this on your local machine, or your production environment)
+* Sendgrid for sending email (You need to set your sendgrid account in ```config/settings.yml```)
 * Rails admin as back end management tool
 and many more ...
 
