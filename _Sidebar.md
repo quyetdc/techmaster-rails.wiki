@@ -1,8 +1,8 @@
-* **Spec**
+**1. Spec**
  * Bookstore
  * Wallet
 
-* **Technical notes**
+**2. Technical notes**
  * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
  * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
  * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
