@@ -26,7 +26,16 @@ rails generate devise User
 
 ####5. Kết nối với client thông qua API
 
-1. [Facebook](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview#user-content-facebook-example)
+A. [Facebook](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview#user-content-facebook-example)
+
+* Tạo Facebook App
+  * Đăng kí tài khoản [facebook developer](https://developers.facebook.com), sau đó đăng kí một ứng dụng [web](https://developers.facebook.com/quickstarts/?platform=web)
+  * Đăng kí [site URL](http://localhost:3000)
+  * Sau đó skip tutorial to view your app, lấy ```APP_ID``` và ```APP_SECRET``` ở dashboard của app facebook
+  * Vào ```Settings```, đăng kí app domain (ví dụ: ```localhost```), nhập email liên hệ, và site url (ví dụ: ```http://localhost:3000```)
+  * Chọn ``` App Reviews ```, sau đó ``` Make App Public ``` để app bạn có thể cho phép mọi người login
+
+* Code Rails
 
 Devise kết nối tới API của bên thứ 3 thông qua module ```omniauthable```. Vì thế, chúng ta cần phải thêm ```ominiauthable``` cho devise
 
@@ -129,3 +138,28 @@ end
 ```
 <%= link_to "Sign Out", destroy_user_session_path, method: :delete, data: { no_turbolink: true } %>
 ```
+
+**Note**
+
+Khi bạn redirect từ Facebook về app, url của bạn sẽ có một số kí tự thừa ```#_=_```
+
+Để loại bỏ những kí tự này, bạn có thể thêm đoạn script dưới đây vào trang view của mình
+
+```
+# app/views/pages/welcome.hmtl.erb
+
+<script>
+    $(document).ready(function(){
+        (function() {
+            "use strict";
+            if (window.location && window.location.hash) {
+                if (window.location.hash === '#_=_') {
+                    window.location.hash = '';
+                    history.pushState('', document.title, window.location.pathname); // nice and clean
+                }
+            }
+        }());
+    });
+</script>
+```
+
