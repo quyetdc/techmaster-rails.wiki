@@ -26,7 +26,7 @@ rails generate devise User
 
 ####5. Kết nối với client thông qua API
 
-A. [Facebook](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview#user-content-facebook-example)
+**A. [Facebook](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview#user-content-facebook-example)**
 
 * Tạo Facebook App
   * Đăng kí tài khoản [facebook developer](https://developers.facebook.com), sau đó đăng kí một ứng dụng [web](https://developers.facebook.com/quickstarts/?platform=web)
