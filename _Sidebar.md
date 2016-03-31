@@ -1,7 +1,7 @@
 **1. Spec**
  * Bookstore
- * Wallet
-
+ * [Ví Online](/quyetdc/techmaster-rails/wiki/wiki/Yêu-cầu-của-dự-án-Ví-Online)
+ 
 **2. Technical notes**
  * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
  * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
