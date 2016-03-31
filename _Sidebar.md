@@ -1,0 +1,11 @@
+* **Spec**
+ * Bookstore
+ * Wallet
+
+* **Technical notes**
+ * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
+ * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
+ * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
+ * [Validation](/quyetdc/techmaster-rails/wiki/Validation)
+ * [Annotate models](/quyetdc/techmaster-rails/wiki/Annotate-models)
+ * [Add template to Rails application](/quyetdc/techmaster-rails/wiki/Add-template-to-a-Rails-Application)
