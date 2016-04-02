@@ -30,7 +30,7 @@ rails generate devise User
 
 * Tạo Facebook App
   * Đăng kí tài khoản [facebook developer](https://developers.facebook.com), sau đó đăng kí một ứng dụng [web](https://developers.facebook.com/quickstarts/?platform=web)
-  * Đăng kí [site URL](http://localhost:3000)
+  * Đăng kí site URL là http://localhost:3000
   * Sau đó skip tutorial to view your app, lấy ```APP_ID``` và ```APP_SECRET``` ở dashboard của app facebook
   * Vào ```Settings```, đăng kí app domain (ví dụ: ```localhost```), nhập email liên hệ, và site url (ví dụ: ```http://localhost:3000```)
   * Chọn ``` App Reviews ```, sau đó ``` Make App Public ``` để app bạn có thể cho phép mọi người login
