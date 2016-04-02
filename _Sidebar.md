@@ -9,5 +9,5 @@
  * [Validation](/quyetdc/techmaster-rails/wiki/Validation)
  * [Annotate models](/quyetdc/techmaster-rails/wiki/Annotate-models)
  * [Add template to Rails application](/quyetdc/techmaster-rails/wiki/Add-template-to-a-Rails-Application)
- * [Quản lý User sử dụng Devise](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)
+ * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)
  * [Sử dụng rails-config để quản lý hằng](/quyetdc/techmaster-rails/wiki/Sử-dụng-rails-config-để-quản-lý-hằng)
