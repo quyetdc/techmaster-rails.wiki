@@ -12,3 +12,4 @@
  * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)
  * [Sử dụng rails-config để quản lý hằng](/quyetdc/techmaster-rails/wiki/Sử-dụng-rails-config-để-quản-lý-hằng)
  * [Rails commands](/quyetdc/techmaster-rails/wiki/rails-commands)
+ * [Các mối quan hệ model trong Rails](/quyetdc/techmaster-rails/wiki/các-mối-quan-hệ-model-trong-Rails)
