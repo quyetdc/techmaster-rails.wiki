@@ -3,13 +3,20 @@
  * [Ví Online](/quyetdc/techmaster-rails/wiki/Yêu-cầu-của-dự-án-Ví-Online)
  
 **2. Technical notes**
- * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
- * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
- * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
- * [Validation](/quyetdc/techmaster-rails/wiki/Validation)
- * [Annotate models](/quyetdc/techmaster-rails/wiki/Annotate-models)
- * [Add template to Rails application](/quyetdc/techmaster-rails/wiki/Add-template-to-a-Rails-Application)
- * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)
- * [Sử dụng rails-config để quản lý hằng](/quyetdc/techmaster-rails/wiki/Sử-dụng-rails-config-để-quản-lý-hằng)
- * [Rails commands](/quyetdc/techmaster-rails/wiki/rails-commands)
- * [Các mối quan hệ model trong Rails](/quyetdc/techmaster-rails/wiki/các-mối-quan-hệ-model-trong-Rails)
+
+ * General
+  * [Validation](/quyetdc/techmaster-rails/wiki/Validation) 
+  * [Annotate models](/quyetdc/techmaster-rails/wiki/Annotate-models)
+  * [Add template to Rails application](/quyetdc/techmaster-rails/wiki/Add-template-to-a-Rails-Application)
+  * [Sử dụng rails-config để quản lý hằng](/quyetdc/techmaster-rails/wiki/Sử-dụng-rails-config-để-quản-lý-hằng)
+  * [Rails commands](/quyetdc/techmaster-rails/wiki/rails-commands)
+  * [Các mối quan hệ model trong Rails](/quyetdc/techmaster-rails/wiki/các-mối-quan-hệ-model-trong-Rails)
+
+ * Bookstore
+  * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
+  * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
+  * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
+
+ * Ví online
+  * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
+  * [Tạo HighchartJS](/quyetdc/techmaster-rails/wiki/Sử-dụng-Lazy-Highchartjs)
