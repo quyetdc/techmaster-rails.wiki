@@ -68,7 +68,7 @@ rails g migration AddOmniauthToUsers provider:string uid:string
 Add Facebook developer account keys cho ứng dụng hiện tại
 
 ```
-# config/devise.rb
+# config/initializers/devise.rb
 # ...
 config.omniauth :facebook, "your_facebook_app_id", "your_facebook_app_secret"
 ```
@@ -162,4 +162,3 @@ Khi bạn redirect từ Facebook về app, url của bạn sẽ có một số k
     });
 </script>
 ```
-
