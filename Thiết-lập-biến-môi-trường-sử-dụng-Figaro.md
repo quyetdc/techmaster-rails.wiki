@@ -25,3 +25,12 @@ end
 ```
 
 _Chú ý:_ là figaro chỉ support 1 level của key-value, nested keys - value trong trong các file yml khác sẽ chưa sử dụng được (April, 2016)
+
+**Thiết lập biến môi trường trên Heroku**
+
+```
+figaro heroku:set -e production
+
+# or for more information, you can use
+figaro heroku:set
+```
