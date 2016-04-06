@@ -114,7 +114,9 @@ ví dụ pie chart trong dự án
                .select('categories.name as category_name, incomes.amount as income_amount')
                .group('categories.name')
                .sum('incomes.amount')
-
+   
+    # note: select trong câu lệnh trên trong trường hợp này không cần thiết
+    
     # binding.pry
     # { next: 1000, shopping: 1000 }
 
