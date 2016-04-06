@@ -12,7 +12,7 @@
   * [Thiết lập biến môi trường sử dụng Figaro](/quyetdc/techmaster-rails/wiki/Thiết-lập-biến-môi-trường-sử-dụng-Figaro)
   * [Rails commands](/quyetdc/techmaster-rails/wiki/rails-commands)
   * [Các mối quan hệ model trong Rails](/quyetdc/techmaster-rails/wiki/các-mối-quan-hệ-model-trong-Rails)
-  * [RSpec-MVC-examples](/quyetdc/techmaster-rails/wiki/RSpec-MVC-examples)
+  * [RSpec MVC examples](/quyetdc/techmaster-rails/wiki/RSpec-MVC-examples)
 
  * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
