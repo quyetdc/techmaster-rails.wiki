@@ -104,6 +104,37 @@ class PagesController < ApplicationController
 end
 ```
 
+**Tạo pie chart**
+So với ```graph```, ```pie chart``` có một chút thay đổi trong ```params chart```
+ví dụ pie chart trong dự án
+
+```
+   _ics = Income.joins(:categories)
+               .where('incomes.issued_at > ? AND incomes.issued_at < ?', first_moment_of_month, last_moment_of_month)
+               .select('categories.name as category_name, incomes.amount as income_amount')
+               .group('categories.name')
+               .sum('incomes.amount')
+
+    # binding.pry
+    # { next: 1000, shopping: 1000 }
+
+    data = []
+
+    _ics.each do |key, value|
+      data << { name: key, y: value }
+      # data truyền cho pie chart là một array của các hash, mỗi hash sẽ gồm 2 cặp key - value như trên
+    end
+
+    if data.count > 0
+      @incomes_chart = LazyHighCharts::HighChart.new('pie') do |f|
+        f.title(text: "Your Finance in #{params[:month]}, #{params[:year]}")
+        f.series(name: "Incomes", data: data)
+
+        f.legend(align: 'right', verticalAlign: 'top', y: 75, x: -50, layout: 'vertical')
+        f.chart({defaultSeriesType: "pie"})
+      end
+    end
+```
 **Bonus**
 
 Vì hệ thống ``` Ví online ``` có hệ thống user và categories. Nên khi query chúng ta chỉ lấy các giá trị do current_user  tạo, và thêm 2 dropdown box cho user chọn, ``` tháng - năm ``` và ``` category ``` 
