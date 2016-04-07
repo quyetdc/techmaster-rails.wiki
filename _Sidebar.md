@@ -22,3 +22,6 @@
  * Ví online
   * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
   * [Tạo HighchartJS](/quyetdc/techmaster-rails/wiki/Sử-dụng-Lazy-Highchartjs)
+
+**3. Ruby Exercises**
+ * [Ruby exercises](/quyetdc/techmaster-rails/wiki/Ruby-Exercises)
