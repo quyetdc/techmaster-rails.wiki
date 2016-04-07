@@ -46,13 +46,10 @@ git add file_name1.rb file_name2.html.erb
 git commit -m 'function A'
 ```
 
-* Push code len bracnh develop
+* Push code len branch develop
 
 ```
 git  push origin long_develop
 ```
 
-* Lên trang github.com và tạo pull request
-
-
-
+* Lên trang github.com và tạo pull request, mình sẽ review và merge code if okay, nếu chưa được sẽ có comments yêu cầu update
