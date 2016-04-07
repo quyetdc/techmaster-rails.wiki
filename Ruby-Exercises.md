@@ -1,8 +1,8 @@
 Một số bài tập Ruby:
 
-**Cơ bản**
+**1. Cơ bản**
 
-1. Đoạn code đưới đây đầu ra là gì
+Đoạn code đưới đây đầu ra là gì
 ```
 #1.1
 puts "unicorn".reverse()
@@ -48,9 +48,7 @@ end
 
 ```
 
-2. 
-
-**Array**
+**2. Array**
 
 2.1. Sự khác nhau trong 2 ví dụ dưới là gì?
 
