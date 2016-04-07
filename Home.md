@@ -13,3 +13,46 @@ The **bookstore** project use
 * Sendgrid for sending email (You need to set your sendgrid account in ```config/settings.yml```)
 * Rails admin as back end management tool
 and many more ...
+
+### How to contribute
+* Clone source code
+```
+git clone git@github.com:quyetdc/techmaster-rails.git
+```
+
+* Tạo branch mới trên local (nếu chưa có, hoặc check out sang bracnh đó, nếu đã có)
+
+example:
+
+```
+git checkout -b long_develop
+
+# or
+
+git checkout long_develop
+```
+
+* Pull code từ master về trước khi code
+
+``` 
+git pull origin master
+```
+
+* Commit changes sau khi code
+
+```
+git add file_name1.rb file_name2.html.erb 
+
+git commit -m 'function A'
+```
+
+* Push code len bracnh develop
+
+```
+git  push origin long_develop
+```
+
+* Lên trang github.com và tạo pull request
+
+
+
