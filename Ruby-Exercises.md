@@ -95,3 +95,51 @@ second = ["puffy", "cool", "busta"]
 ```
 Tạo Array chứa các phần tử của array đầu tiên nhưng không chứa các phần tử của array thứ hai
 
+**3. Hash**
+3.1 
+```
+people = [
+  {:name => "bob", :age => 42},
+  {:name => "frank", :age => 13}
+]
+```
+
+Tạo một array có các name của people đặt trong array. Kết quả sẽ là: ["bob", "frank"]
+
+
+3.2
+```
+cities = {
+  santa_cruz: "chill",
+  new_york: "intense"
+}
+```
+Từ cities hash ở trên hãy in ra:
+```
+"santa_cruz is chill"
+"new_york is intense"
+```
+
+3.3
+```
+movie = {
+  "dude" => [],
+  "where's" => "",
+  "my" => {},
+  "car" => Object.new
+}
+```
+
+Từ hash trên hãy in ra chuỗi string "dude where's my car".
+
+3.4
+```some_hash = {a: 123, b: 456}```
+
+Chuyển đổi some_hash thành ``` [[:a, 123], [:b, 456]] ```
+
+3.5
+```
+h1 = {surfing: "fun"}
+h2 = {rock_climbing: "scary"}
+```
+Từ h1 and h2 to construct the following hash: ```{:surfing => "fun", :rock_climbing => "scary"}```
