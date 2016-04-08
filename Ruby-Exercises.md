@@ -144,3 +144,86 @@ h1 = {surfing: "fun"}
 h2 = {rock_climbing: "scary"}
 ```
 Từ h1 and h2 to construct the following hash: ```{:surfing => "fun", :rock_climbing => "scary"}```
+
+**4. Class**
+
+4.1
+Giải thích / đọc hiểu doạn Code dưới đây
+```
+class Dog
+  def initialize
+    @bark = "ruff ruff"
+  end
+
+  def speak
+    "I like to #{@bark}"
+  end
+end
+
+fido = Dog.new
+puts fido.speak()
+```
+
+4.2
+Out put của đoạn Code dưới đây
+```
+class Computer
+  def initialize
+    @sound = "beep beep"
+  end
+
+  def self.about
+    "Sometimes I go #{@sound}"
+  end
+end
+
+p Computer.about
+```
+
+4.3
+Đoạn code dưới đây in ra gì
+```
+class Chair
+  AGE = "been around the block"
+  def self.about
+    "I'm old and I've #{AGE}"
+  end
+end
+
+p Chair.about
+```
+
+4.4
+Đoạn code dưới đây sẽ cho ra output như thế nào
+
+```
+class Person
+  def initialize(first_name, last_name)
+    @first_name = first_name
+    @last_name = last_name
+  end
+
+  def full_name
+    "#{@first_name} #{@last_name}"
+  end
+end
+
+class Doctor < Person
+  def full_name
+    "Dr. #{super}"
+  end
+end
+
+dr_phil = Doctor.new("Phil", "McGraw")
+p dr_phil.full_name
+```
+
+4.5
+module & class
+
+```
+module Purr; end
+class Cat
+  include Purr
+end
+```
