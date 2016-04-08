@@ -96,6 +96,7 @@ second = ["puffy", "cool", "busta"]
 Tạo Array chứa các phần tử của array đầu tiên nhưng không chứa các phần tử của array thứ hai
 
 **3. Hash**
+
 3.1 
 ```
 people = [
