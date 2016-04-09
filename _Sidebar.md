@@ -23,7 +23,8 @@
   * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
   * [Tạo HighchartJS](/quyetdc/techmaster-rails/wiki/Sử-dụng-Lazy-Highchartjs)
 
-**3. Ruby Practices**
+**3. Ruby**
  * [Ruby quizzes](/quyetdc/techmaster-rails/wiki/Ruby-quizzes)
  * [Ruby exercises](/quyetdc/techmaster-rails/wiki/Ruby-exercises)
  * [Ruby Quizz answers](/quyetdc/techmaster-rails/wiki/Ruby-Quizz-answers)
+ * [Ruby Coding Convention](/quyetdc/techmaster-rails/wiki/Ruby-Coding-Convention)
