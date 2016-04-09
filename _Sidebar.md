@@ -26,3 +26,4 @@
 **3. Ruby Practices**
  * [Ruby quizzes](/quyetdc/techmaster-rails/wiki/Ruby-quizzes)
  * [Ruby exercises](/quyetdc/techmaster-rails/wiki/Ruby-exercises)
+ * [Ruby Quizz answers](/quyetdc/techmaster-rails/wiki/Ruby-Quizzes-answer)
