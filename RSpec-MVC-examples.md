@@ -16,6 +16,7 @@
 
 ### References
 * [Built in matchers](https://www.relishapp.com/rspec/rspec-expectations/docs/built-in-matchers)
+
 ### Model spec
 
 ```
