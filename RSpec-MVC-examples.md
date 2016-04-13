@@ -14,6 +14,8 @@
 
 4. Run spec test by command: ```rspec spec``` or we can run each folder like this ```rspec spec/controllers``` or run each file: ```rspec spec/models/user_rspec.rb```
 
+### References
+* [Built in matchers](https://www.relishapp.com/rspec/rspec-expectations/docs/built-in-matchers)
 ### Model spec
 
 ```
