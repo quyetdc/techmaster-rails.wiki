@@ -16,6 +16,7 @@
 
 ### References
 * [Built in matchers](https://www.relishapp.com/rspec/rspec-expectations/docs/built-in-matchers)
+* [Rails active record validation](http://guides.rubyonrails.org/active_record_validations.html)
 
 ### Model spec
 
