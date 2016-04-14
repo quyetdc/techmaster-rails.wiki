@@ -1,7 +1,7 @@
 **1. Spec**
  * Bookstore
  * [Ví Online](/quyetdc/techmaster-rails/wiki/Yêu-cầu-của-dự-án-Ví-Online)
- 
+ * [Load CSV](/quyetdc/techmaster-rails/wiki/Load-CSV)
 **2. Technical notes**
 
  * General
