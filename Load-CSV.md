@@ -14,5 +14,5 @@ Xây dựng một ứng dụng Rails có chức năng:
 
 - Sort products ( có thể dùng js library, hoặc tạo request lên server, trả về data đã sort )
 
-[(Sample Product CSV)](https://github.com/quyetdc/techmaster-rails/blob/master/documents/Sample-Products.csv)
+[Sample Product CSV](https://github.com/quyetdc/techmaster-rails/blob/master/documents/Sample-Products.csv)
 
