@@ -16,6 +16,7 @@
   * [RSpec MVC examples](/quyetdc/techmaster-rails/wiki/RSpec-MVC-examples)
   * [Pagination](/quyetdc/techmaster-rails/wiki/Pagination)
   * [Image Uploading](/quyetdc/techmaster-rails/wiki/Upload-Image)
+  * [Google Captcha](/quyetdc/techmaster-rails/wiki/Add-Recapcha)
 
  * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
