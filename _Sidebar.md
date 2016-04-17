@@ -15,6 +15,7 @@
   * [Các mối quan hệ model trong Rails](/quyetdc/techmaster-rails/wiki/các-mối-quan-hệ-model-trong-Rails)
   * [RSpec MVC examples](/quyetdc/techmaster-rails/wiki/RSpec-MVC-examples)
   * [Pagination](/quyetdc/techmaster-rails/wiki/Pagination)
+  * [Image Uploading](/quyetdc/techmaster-rails/wiki/Upload-Image)
 
  * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
