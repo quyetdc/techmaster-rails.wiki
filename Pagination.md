@@ -51,9 +51,24 @@ Thông thường, code controller của bạn sẽ như dưới đây
 
 ### Views
 
-Cũng giống như phương thức helper cũ, bạn chỉ cần gọi ```paginate``` helper:
-```<%= paginate @users %>```
-Nó sẽ render một số ```?page=N``` các liên kết đánh số trang được bao bởi một thẻ <nav>
+```
+<div class="container">
+    <div class="users row">
+        <%= paginate(@users) %>
+        <% @users.each do |user| %>
+        <div class="panel panel-default">
+            <%= link_to user_path(user) do %>
+            <div class="panel-body">
+                <%= image_tag(user.avatar.url(:medium)) %>
+                <p><%= user.full_name %></p>
+            </div>
+            <% end %>
+        </div>
+        <% end %>
+        <%= paginate(@users) %>
+    </div>
+</div>
+```
 
 ### Một số helpers
 
