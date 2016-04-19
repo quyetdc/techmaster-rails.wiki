@@ -14,9 +14,9 @@ Chạy ``` bundle install```
 
 ### Thiết lập các giá trị chung
 
-Bạn có thể thiết lập lại các giá trị mặc định bằng cách ghi đè sử dụng phương thức ``` Kaminari.configure```
+Có 1 cách tiện dụng để chỉnh sửa các giá trị mặc định trong thư mục config/initializers . Chạy câu lệnh khởi tạo dưới đây, sau đó sửa file kaminari_config.rb
 
-``` 
+``` % rails g kaminari:config ```
 default_per_page      # mặc định là 25
 max_per_page          # mặc định là nil
 max_pages             # mặc định là nil
@@ -28,10 +28,6 @@ page_method_name      # mặc định là :page
 param_name            # mặc định là :page
 params_on_first_page  # mặc định là false
 ``` 
-
-Có 1 cách tiện dụng để chỉnh sửa các giá trị mặc định trong thư mục config/initializers . Chạy câu lệnh khởi tạo dưới đây, sau đó sửa file khởi tạo
-
-``` % rails g kaminari:config ```
 
 ### Thiết lập giá trị mặc định per_page cho mỗi model
 
@@ -75,6 +71,5 @@ sau đó sửa chữa các partials ở trong thư mục ứng dụng của bạ
 * Các Themes 
 
 ```% rails g kaminari:views THEME```
-
 
 
