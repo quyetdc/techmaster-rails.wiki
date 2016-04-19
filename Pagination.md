@@ -17,6 +17,7 @@ Chạy ``` bundle install```
 Có 1 cách tiện dụng để chỉnh sửa các giá trị mặc định trong thư mục config/initializers . Chạy câu lệnh khởi tạo dưới đây, sau đó sửa file kaminari_config.rb
 
 ``` % rails g kaminari:config ```
+
 default_per_page      # mặc định là 25
 max_per_page          # mặc định là nil
 max_pages             # mặc định là nil
