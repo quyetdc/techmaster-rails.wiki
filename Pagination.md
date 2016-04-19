@@ -85,8 +85,10 @@ Kaminari giới thiệu 1 cách tiện dụng để khởi tạo template
 
 sau đó sửa chữa các partials ở trong thư mục ứng dụng của bạn ```app/views/kaminari/```
 
-* Các Themes 
+* Cái đặt themes 
 
 ```% rails g kaminari:views THEME```
+
+
 
 
