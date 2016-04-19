@@ -108,3 +108,33 @@ Image.create(file: File.open('path/to/images/camera-bg.jpg'), name: 'Test Image'
   </p>
 <% end %>
 ```
+
+### Part 2: Upload image to cloud using Cloudinary
+
+* Đăng kí tài khoản [Cloudinary](https://cloudinary.com/users/register/free)
+
+* Download ```cloudinary.yml``` và save vào thư mục ``` config ```
+
+* Add gem 'cloudinary'
+
+```
+gem 'carrierwave'
+gem "mini_magick"
+gem 'cloudinary'
+```
+
+* Update Uploader
+
+```
+class FileUploader < CarrierWave::Uploader::Base
+
+  # Include RMagick or MiniMagick support:
+  # include CarrierWave::RMagick
+  include CarrierWave::MiniMagick
+  include Cloudinary::CarrierWave
+
+  # ...
+  #  Remove   storage :file
+  # Vì mình sẽ lưu trên cloudinary, không phải lưu tại local directory nữa
+end
+```
