@@ -18,6 +18,7 @@ Có 1 cách tiện dụng để chỉnh sửa các giá trị mặc định tron
 
 ``` % rails g kaminari:config ```
 
+```
 default_per_page      # mặc định là 25
 max_per_page          # mặc định là nil
 max_pages             # mặc định là nil
