@@ -69,6 +69,12 @@ class MyUploader < CarrierWave::Uploader::Base
 end
 ```
 
+* Mount uploader to model attribute
+
+```
+mount_uploader :avatar, AvatarUploader
+```
+
 * Testing in Console
 
 ```
