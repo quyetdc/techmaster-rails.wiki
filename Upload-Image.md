@@ -80,7 +80,9 @@ end
 * Mount uploader to model attribute
 
 ```
-mount_uploader :avatar, AvatarUploader
+class Image < ActiveRecord::Base
+  mount_uploader :file, FileUploader
+end
 ```
 
 * Testing in Console
