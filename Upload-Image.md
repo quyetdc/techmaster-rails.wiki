@@ -48,6 +48,14 @@ gem 'carrierwave'
 rails generate uploader File
 ```
 
+* Add Carrierwave ORM
+
+```
+# config/environment.rb
+require 'carrierwave/orm/activerecord'
+
+```
+
 * Adding version
 
 We need to install minimagick first
