@@ -1,4 +1,4 @@
-## 1. Cài đặt Ruby
+### 1. Cài đặt Ruby
 
 Trong khóa học, chúng ta sẽ thực hành trên Hệ điều hành là Ubuntu ( Hoặc các hệ điều hành nhân Linux khác ). Quá trình làm Ruby, Rails sẽ sử dụng khá nhiều tới Terminal. Các bạn có thể mở terminal trên Ubuntu: ```CTRL + ALT + T```
 
@@ -38,11 +38,11 @@ Trong khóa học, chúng ta sẽ thực hành trên Hệ điều hành là Ubun
  gem install rails
  ```
 
-2. Code Ruby Online
+### 2. Code Ruby Online
 
 We can use [Repl.it](https://repl.it/languages/ruby)
 
-3. Một số lệnh / bài toán cơ bản:
+### 3. Một số lệnh / bài toán cơ bản:
 
 ```
 name = "Quyet"
@@ -65,7 +65,7 @@ n1 + n2
 n2 % n1
 
 # Conditional statements
-```
+
 if x < 10 then
   ...
 elsif x < 20 
@@ -73,7 +73,7 @@ elsif x < 20
 else
   ...
 end
-```
+
 
 # Loop example:
 for i in a
@@ -118,12 +118,14 @@ p = SumNum.new(3,4)
 p.sum
 ```
 
-4. Một số bài tập cơ bản
+### 4. Một số bài tập cơ bản
 
 * xử lí array & string
 
+```
 input = ['Linh', 'Thanh']
 ## output = 'Hi Linh, Thanh! Welcome to Ruby on Rails class'
+```
 
 * Đếm số chữ số của 1 số
 
