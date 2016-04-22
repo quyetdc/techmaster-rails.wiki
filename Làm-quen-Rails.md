@@ -84,3 +84,27 @@ Trong khuôn khổ của lesson này, chúng ta sẽ chỉ làm quen, giới thi
 gem "twitter-bootstrap-rails"
 ```
 
+* Generate Bootstrap for the application
+```
+rails generate bootstrap:install static
+```
+
+* Tạo 'áo mới' cho layout
+
+```
+rails g bootstrap:layout application
+```
+
+Câu lệnh trên sẽ thay thê file ```app/views/application.html.erb``` bằng một file khác có bootstrap template
+
+* Vẽ 'giao diện' mới users
+
+```
+rails g bootstrap:themed users
+```
+
+Câu lệnh trên sẽ update các files trong folder ``` app/views/users ```
+
+* Restart lại server.
+
+Goodluck!
