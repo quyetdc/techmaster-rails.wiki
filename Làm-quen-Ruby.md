@@ -42,6 +42,9 @@ Trong khóa học, chúng ta sẽ thực hành trên Hệ điều hành là Ubun
 
 We can use [Repl.it](https://repl.it/languages/ruby)
 
+Or play around with Ruby here:
+[http://tryruby.org](http://tryruby.org/levels/2/challenges/1)
+
 ### 3. Một số lệnh / bài toán cơ bản:
 
 ```
