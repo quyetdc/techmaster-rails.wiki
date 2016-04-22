@@ -135,3 +135,7 @@ input = ['Linh', 'Thanh']
 * Tìm những phần tử chung của 2 array ( không sử dụng built in method )
 
 * Tìm chuỗi đảo ngược của 1 chuỗi kí tự ( không sử dụng built in method )
+
+* Mini game Dự đoán số. Người dùng sẽ nhập một con số, máy tính sẽ đưa ra thông điệp con số chính xác / nhỏ hơn / lớn hơn so với con số ban đầu
+
+* In ra bảng cửu chương sử dụng nested loop
