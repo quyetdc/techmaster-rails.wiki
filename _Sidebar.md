@@ -28,6 +28,7 @@
   * [Tạo HighchartJS](/quyetdc/techmaster-rails/wiki/Sử-dụng-Lazy-Highchartjs)
 
 **3. Ruby**
+ * [1st day - Ruby part](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
  * [Ruby Coding Convention](/quyetdc/techmaster-rails/wiki/Ruby-Coding-Convention)
  * [Ruby quizzes](/quyetdc/techmaster-rails/wiki/Ruby-quizzes)
  * [Ruby exercises](/quyetdc/techmaster-rails/wiki/Ruby-exercises)
