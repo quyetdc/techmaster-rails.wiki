@@ -1,7 +1,12 @@
 ####1. [Devise](https://github.com/plataformatec/devise)
 Giải pháp toàn diện cho việc quản lý User, từ registration, tới authentication ...
 
-Để cài đặt devise
+* References
+ * https://github.com/plataformatec/devise
+ - https://github.com/plataformatec/devise/wiki
+ - https://github.com/plataformatec/devise#getting-started
+
+* Cài đặt devise
 
 ```
 # Gemfile
@@ -12,19 +17,89 @@ Config devise
 ```
 rails generate devise:install
 ```
-Gắn kết devise với model / hoặc tạo model user mới
 
+Gắn kết devise với model / hoặc tạo model user mới
 ```
 rails generate devise User
 ```
 
-####2. User bình thường
+#### 2 Các module
 
-####3. User từ các ứng dụng khác
+- Database Authenticatable: encrypts and stores a password in the database to validate the
+authenticity of a user while signing in.
 
-####4. Phân quyền cho user
+- Omniauthable: adds OmniAuth (https://github.com/intridea/omniauth) support. --> MultiProvider
+Authentication
 
-####5. Kết nối với client thông qua API
+- Confirmable: sends emails with confirmation instructions and verifies whether an account is
+already confirmed during sign in.
+
+- Recoverable: resets the user password and sends reset instructions.
+
+- Registerable: handles signing up users through a registration process, also allowing them to
+edit and destroy their account.
+
+- Rememberable: manages generating and clearing a token for remembering the user from a
+saved cookie.
+
+- Trackable: tracks sign in count, timestamps and IP address.
+
+- Timeoutable: expires sessions that have not been active in a specified period of time.
+
+- Validatable: provides validations of email and password. It's optional and can be customized,
+so you're able to define your own validations.
+
+- Lockable: locks an account after a specified number of failed sign-in attempts. Can unlock via
+email or after a specified time period.
+
+#### 3. Một số helpers thường sử dụng
+
++ To set up a controller with user authentication
+```
+before_action :authenticate_user!
+```
+Câu lệnh trên được sử dụng để yêu cầu user đăng nhập / xác thực trước khi thực hiện các action khác
+
++ Kiểm tra xem user sign in hay chưa
+
+```
+user_signed_in?
+```
+
++ Gọi user đang sign in
+```
+current_user
+```
+
+####4. Custom controllers & views
+
++ Create your custom controllers:
+```
+rails generate devise:controllers [scope]
+
+Ex: rails generate devise:controllers users
+```
+
++ Tell the router to use this controller:
+```
+devise_for :users, controllers: { sessions: "users/sessions" }
+```
+
++ Create custom views
+```
+rails generate devise:views users
+```
+
++ Copy the views from devise/sessions to users/sessions. Since the controller was
+changed, it won't use the default views located in devise/sessions. (có thể cần - hoặc không)
+
++ You can reference this resources
+https://github.com/plataformatec/devise/tree/master/app/controllers/devise
+
++ Rspec Controller
+https://colindao.wordpress.com/2014/11/13/rspec-custom-devise-json-requests/
+
+####5. Kết nối với Ứng dụng khác
 
 **A. [Facebook](https://github.com/plataformatec/devise/wiki/OmniAuth:-Overview#user-content-facebook-example)**
 
@@ -162,3 +237,5 @@ Khi bạn redirect từ Facebook về app, url của bạn sẽ có một số k
     });
 </script>
 ```
+
+####6. Phân quyền cho user
