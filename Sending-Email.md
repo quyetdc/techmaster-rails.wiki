@@ -179,9 +179,16 @@ class Notifier < ActionMailer::Base
 
 end
 
+# create mailers views
+# app/views/notifier/subscribe.html.erb
+Welcome to subscribe to our page!
+
+
 # And then call it in controller action
+# app/controllers/subscribes_controller.rb
 def subscribe
   Notifier.subscribe(subscriber).deliver_now
 end
+
 
 ```
