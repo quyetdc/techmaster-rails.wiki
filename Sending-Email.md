@@ -170,11 +170,11 @@ class Notifier < ActionMailer::Base
   sendgrid_category :use_subject_lines
   sendgrid_enable   :ganalytics, :opentrack
 
-  default from: Settings.mailer.from_default
+  default from: Your_Sender_email
 
-  def subscribe(subscriber)
+  def subscribe(user)
     sendgrid_category "Welcome"
-    mail to: subscriber.email, subject: "Welcome our books online store"
+    mail to: user.email, subject: "Welcome our books online store"
   end
 
 end
@@ -186,7 +186,7 @@ Welcome to subscribe to our page!
 
 # And then call it in controller action
 # app/controllers/subscribes_controller.rb
-def subscribe
+def your_action
   Notifier.subscribe(subscriber).deliver_now
 end
 
