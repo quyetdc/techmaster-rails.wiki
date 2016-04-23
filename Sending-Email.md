@@ -119,6 +119,13 @@ heroku config:get SENDGRID_PASSWORD
 config.action_mailer.raise_delivery_errors = true
 ```
 
+- Disable / comment recomfirmable
+
+```
+#config/initializers/devise.rb
+# config.reconfirmable = true
+```
+
 - Enable devise confirmable for user model
 
 ```
