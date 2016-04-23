@@ -99,6 +99,7 @@ heroku config:get SENDGRID_PASSWORD
     config.action_mailer.raise_delivery_errors = true
     config.action_mailer.perform_deliveries = true
     config.action_mailer.delivery_method = :smtp
+    config.action_mailer.default_url_options = {:host => "localhost:3000"}
 
     config.action_mailer.smtp_settings = {
         :address        => 'smtp.sendgrid.net',
@@ -120,7 +121,37 @@ config.action_mailer.raise_delivery_errors = true
 
 - Enable devise confirmable for user model
 
-- Add confirm_at for users table
+```
+# app/models/user.rb
+class User < ActiveRecord::Base
+  # Include default devise modules. Others available are:
+  # :confirmable, :lockable, :timeoutable and :omniauthable
+  devise :database_authenticatable, :registerable,
+         :recoverable, :rememberable, :trackable, :validatable,
+         :omniauthable, :confirmable, :omniauth_providers => [:facebook]
+
+  # ...
+end
+```
+
+- Add confirmable data for users table
+
+```
+## db/migrate/..._add_confirmable_to_devise.rb
+class AddConfirmableToDevise < ActiveRecord::Migration
+  def up
+    add_column :users, :confirmation_token, :string
+    add_column :users, :confirmed_at, :datetime
+    add_column :users, :confirmation_sent_at, :datetime
+    add_index :users, :confirmation_token, unique: true
+  end
+
+  def down
+    remove_columns :users, :confirmation_token, :confirmed_at, :confirmation_sent_at
+  end
+end
+
+```
 
 - You might want to add a mailer class to use
 ```
