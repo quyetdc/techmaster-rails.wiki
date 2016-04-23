@@ -162,6 +162,7 @@ end
 
 - You might want to add a mailer class to use
 ```
+# app/mailers/notifier.rb
 class Notifier < ActionMailer::Base
 
   include SendGrid
@@ -177,4 +178,10 @@ class Notifier < ActionMailer::Base
   end
 
 end
+
+# And then call it in controller action
+def subscribe
+  Notifier.subscribe(subscriber).deliver_now
+end
+
 ```
