@@ -17,6 +17,7 @@
   * [Pagination](/quyetdc/techmaster-rails/wiki/Pagination)
   * [Image Uploading](/quyetdc/techmaster-rails/wiki/Upload-Image)
   * [Google Captcha](/quyetdc/techmaster-rails/wiki/Add-Recapcha)
+  * [Debug ứng dụng Rails](/quyetdc/techmaster-rails/wiki/Debug ứng dụng Rails)
 
  * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
