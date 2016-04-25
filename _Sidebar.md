@@ -34,6 +34,7 @@
  * [Ruby exercises](/quyetdc/techmaster-rails/wiki/Ruby-exercises)
  * [Ruby Quizz answers](/quyetdc/techmaster-rails/wiki/Ruby-Quizz-answers)
  * [Bài tập Ruby cơ bản (1)](/quyetdc/techmaster-rails/wiki/Bài-tập-Ruby-cơ-bản-(-1-))
+
 **On lab class**
  * [1st day - Ruby part](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
  * [1st day - Rails part](/quyetdc/techmaster-rails/wiki/Làm-quen-Rails)
