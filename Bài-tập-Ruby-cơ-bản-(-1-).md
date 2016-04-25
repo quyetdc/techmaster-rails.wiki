@@ -18,13 +18,17 @@
 6. Viết chương trình cho phép nhập vào 1 số, và xác định ( in ra ) xem có phải là số nguyên tố hay không
 
 7. Viết chương trình cho phép nhập điểm của các môn Vật lý, Hóa học, Sinh học, Toán học Và Khoa học máy tính. 
-Tính điểm số trung bình và xếp hạng dựa trên tiêu chí
+  Tính điểm số trung bình và xếp hạng dựa trên tiêu chí
 
-Trung bình > 90% : Loại A
-Trung bình > 80% : Loại B
-Trung bình > 70% : Loại C
-Trung bình > 60% : Loại D
-Trung bình < 50% : Loại E
+  * Trung bình > 90% : Loại A
+
+  * Trung bình > 80% : Loại B
+
+  * Trung bình > 70% : Loại C
+
+  * Trung bình > 60% : Loại D
+
+  * Trung bình < 50% : Loại E
 
 8. Viết chương trình cho phép nhập vào 1 số tự nhiên ( N ), và in ra các số tự nhiên từ ( N ) về 1
 
