@@ -149,3 +149,26 @@ Sample html file
 </style>
 
 ```
+
+### 2. Sử dụng elasticsearch và searchkick trên Heroku 
+
+Chọn 1 trong các add-on: ``` SearchBox ```, ``` Bonsai ```, hoặc ``` Elastic Cloud ```.
+
+```
+# SearchBox
+heroku addons:create searchbox:starter
+heroku config:set ELASTICSEARCH_URL=`heroku config:get SEARCHBOX_URL`
+
+# Bonsai
+heroku addons:create bonsai
+heroku config:set ELASTICSEARCH_URL=`heroku config:get BONSAI_URL`
+
+# Found
+heroku addons:create foundelasticsearch
+heroku config:set ELASTICSEARCH_URL=`heroku config:get FOUNDELASTICSEARCH_URL`
+
+```
+
+Sau đó chạy lệnh: 
+
+``` heroku run rake searchkick:reindex CLASS=Product ```
