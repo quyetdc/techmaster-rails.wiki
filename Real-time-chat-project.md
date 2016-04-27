@@ -118,7 +118,7 @@ jQuery ->
 ```
 # comments/create.js.erb
 publisher = client.publish('/comments', {
-  message: '<%= render j render @comment %>'
+  message: '<%= j render @comment %>'
 });
 ```
 => Publisher sẽ truyền ``` <%= @comment %> ``` là html code của comment, và truyền tới kênh ``` /comments ```
