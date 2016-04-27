@@ -22,7 +22,6 @@ gem 'thin'
 config.middleware.delete Rack::Lock
 config.middleware.use FayeRails::Middleware, mount: '/faye', :timeout => 25
 ```
-
 => Chúng ta cho Rails biết sẽ sử dụng Faye như một ```middleware``` (tầng kiến trúc / phần mềm giúp gắn kết các tầng / phần / phần mềm lại với nhau), và chỏ tới route ``` /faye ```
 
 * Require Faye js
@@ -30,6 +29,18 @@ config.middleware.use FayeRails::Middleware, mount: '/faye', :timeout => 25
 # application.js
 
 //= require faye
+```
+
+* Để khởi động dự án, chúng ta dùng lệnh
+
+```
+$ thin start
+```
+
+* Để xem log dự án trong terminal ( hoặc tab khác )
+
+```
+$ tail log/development.log -f -n 200
 ```
 
 * Tạo ``` Comment ``` resource
@@ -51,6 +62,37 @@ gem 'jquery-turbolinks'
 //= require turbolinks
 ``` 
 
+* Edit views
+
+```
+# views/comments/index.html.erb
+<h1>Join the discussion</h1>
+
+<%= render 'form' %>
+
+<div id="comments">
+    <ul class="media-list">
+      <%= render @comments %>
+    </ul>
+</div>
+
+# views/comments/_comment.html.erb
+<p><%= comment.content %></p>
+
+# views/comments/_form.html.erb 
+<%= form_for @comment, remote: true do |f| %>
+      <div>
+        <%= f.label :content, 'Enter your comment:' %>
+        <%= f.text_area :content, rows: 3, required: true, maxlength: 2000 %>
+        <small class="label label-warning">Cannot be blank or contain more than 2000 symbols.</small>
+      </div>
+
+      <%= f.submit 'Submit'%>
+<% end %>
+
+# 
+```
+
 * Tạo file ```comments.coffee```
 
 ```
@@ -61,7 +103,7 @@ jQuery ->
     $('#comments').find('.media-list').prepend(payload.message) if payload.message
 ```
 
-=> Chúng ta đang tạo một Faye client subscribe kênh '/comments'. Mỗi khi có comment mới truyền tới kênh đó, chúng ta sẽ th
+=> Chúng ta đang tạo một Faye client subscribe kênh '/comments'. Mỗi khi có comment mới truyền tới kênh đó, chúng ta sẽ chèn nội dung comment vào list các comment
 
 * Require comments js
 
@@ -71,16 +113,16 @@ jQuery ->
 //= require comments
 ```
 
-* Tạo publisher khi tạo comment
+* Do form của chúng ta đang sử dụng remote form, tức là khi submit, ```comments#create``` sẽ gọi file ``` create.js.erb ```. Khi đó, chúng ta sẽ publish comment lên kênh ``` /comments ```, là kênh mà file list comments đang subscribe.
 
 ```
 # comments/create.js.erb
 publisher = client.publish('/comments', {
-  message: '<%= j render @comment %>'
+  message: '<%= render j render @comment %>'
 });
 ```
-
 => Publisher sẽ truyền ``` <%= @comment %> ``` là html code của comment, và truyền tới kênh ``` /comments ```
+``` j ``` là cách gọi tắt của ``` escape_javascript ```, dùng để render partial trong file js
 
 * Update trạng thái của button post khi tạo comment
 
@@ -105,3 +147,18 @@ publisher.errback(function() {
   alert('There was an error while posting your comment.');
 });
 ```
+
+* Update controller
+
+```
+# controllers/comments_controller.rb
+def index
+    @comment = Comment.new
+    @comments = Comment.all
+end
+
+def create
+    @comment = Comment.create(comment_params)
+end
+```
+
