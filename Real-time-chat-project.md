@@ -162,3 +162,21 @@ def create
 end
 ```
 
+* Upload to Heroku
+
+Để có thể upload dự án lên heroku, các bạn tạo  file Procfile
+
+```
+web: bundle exec rails server thin -p $PORT -e $RACK_ENV
+```
+
+và add gems cho môi trường production
+
+```
+group :production do
+  gem 'rails_12factor'
+  gem 'pg'
+end
+
+```
+
