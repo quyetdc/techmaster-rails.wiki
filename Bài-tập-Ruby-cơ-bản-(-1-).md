@@ -38,23 +38,22 @@
 
 11. Nhập một số ( từ 5 tới 10): 10
 
-Và in ra tam giác số
+ Và in ra tam giác số
 
-```
-1
-12
-123
-1234
-12345
-123456
-1234567
-12345678
-123456789
-12345678910
-```
+ ```
+ 1
+ 12
+ 123
+ 1234
+ 12345
+ 123456
+ 1234567
+ 12345678
+ 123456789
+ 12345678910
+ ```
 
 12. Viết chương trình nhập vào 1 số lẻ từ 5 - 10 và in ra tam giác số đảo ngược
-
 ```
 7777777
  55555
@@ -68,29 +67,29 @@ Và in ra tam giác số
 
 15. Viết chương trình in ziczac
 
-Ví dụ
+ Ví dụ
 
 ```
-Nhập vào số zizac: 4
-Nhập số sao trong ziczac: 5
+ Nhập vào số zizac: 4
+ Nhập số sao trong ziczac: 5
 
-=> output:
+ => output:
+ 
+     *       *
+    * *     * *
+   *   *   *   *
+  *     * *     *
+ *       *       *
 
-    *       *
-   * *     * *
-  *   *   *   *
- *     * *     *
-*       *       *
+ Nhập vào số zizac: 3
+ Nhập số sao trong ziczac: 5
 
-Nhập vào số zizac: 3
-Nhập số sao trong ziczac: 5
+ => output:
 
-=> output:
-
-    *       *
-   * *     * 
-  *   *   *
- *     * * 
-*       *  
+     *       *
+    * *     * 
+   *   *   *
+  *     * * 
+ *       *  
 ```
 
