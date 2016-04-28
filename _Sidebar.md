@@ -38,5 +38,7 @@
 **On lab class**
  * [1st day - Ruby part](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
  * [1st day - Rails part](/quyetdc/techmaster-rails/wiki/Làm-quen-Rails)
+ * [2nd day - Rails MVC](https://github.com/quyetdc/techmaster-rails/blob/master/documents/RoR_intro.pdf)
  * [2nd day - Github and Heroku](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Github-&-Heroku-deployment)
  * [2nd day - Testing Ruby](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Ruby)
+ * [Simple pages Application](/quyetdc/techmaster-rails/wiki/Simple-Pages-Application)
