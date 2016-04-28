@@ -1,7 +1,7 @@
 
 #### 1. Autocomplete search using ``` searchkick ``` and ``` typeahead js ```
 
-- Install Elastichsearch by downloading zip file, unzip, cd to elasticsearch directory and run ```bin/elasticsearch -d```
+- Install Elastichsearch by downloading zip file, unzip, cd to elasticsearch directory and run ``` bin/elasticsearch -d ```
 
 - Add gem searchkick, which is used to powerful searching in Rails
 
