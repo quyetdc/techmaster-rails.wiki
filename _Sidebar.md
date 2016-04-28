@@ -38,3 +38,4 @@
 **On lab class**
  * [1st day - Ruby part](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
  * [1st day - Rails part](/quyetdc/techmaster-rails/wiki/Làm-quen-Rails)
+ * [2nd day - Github and Heroku](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Github-&-Heroku-deployment)
