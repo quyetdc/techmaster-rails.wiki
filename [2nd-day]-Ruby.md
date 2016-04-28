@@ -16,7 +16,43 @@ Các bạn tham khảo thêm về [RSpec](http://rspec.info/)
 gem instal rspec
 ```
 
-* Bài toán của chúng ta là phân tích 1 số thành tích các số nguyên tố
+* Bài toán của chúng ta là phân tích 1 số thành tích các số nguyên tố, và bái toán tính tích của hai số tự nhiên
+
+* Tạo file ```multiple``` và ```multiple.rspec```, đặt trong cùng một thư mục
+
+* Code
+```
+# multiple.rb
+
+class Multiple
+end
+
+# multiple_rspec.rb
+require_relative 'multiple'
+
+describe "Multiple" do
+  before do
+    @multiple = Multiple.new() ## initialize Multiple object
+  end
+
+  describe "function list multiples of 3" do
+    it "normal range" do
+      results = @multiple.list_multiples(3, [5, 10]) ## 3: so chia, [5, 10]: range, can duoi 5, can tren 10
+      expect(results).to eql([6, 9])
+    end
+
+    it "empty range" do
+      results = @multiple.list_multiples(3, [])
+      expect(results).to eql([])
+    end
+
+    it "invalid range" do
+      results = @multiple.list_multiples(3, [10, 5])
+      expect(results).to eql("invalid range")
+    end
+  end
+end
+```
 
 * Tạo file ```factorize``` và ```factorize.rspec```, đặt trong cùng một thư mục
 
