@@ -64,6 +64,7 @@ git pull origin master
 
 #8 Push code lên remote repository sau khi commit
 git push origin master
+```
 
 ## B. Heroku
 
