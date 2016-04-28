@@ -35,3 +35,62 @@
 9. Viết chương trình loại bỏ các phần tử trùng lặp trong 1 array mà không sử dụng hàm có sẵn Ruby
 
 10. Viết chương trình phân tích 1 số thành tích của các số nguyên tố ( nếu có thể )
+
+11. Nhập một số ( từ 5 tới 10): 10
+
+Và in ra tam giác số
+
+```
+1
+12
+123
+1234
+12345
+123456
+1234567
+12345678
+123456789
+12345678910
+```
+
+12. Viết chương trình nhập vào 1 số lẻ từ 5 - 10 và in ra tam giác số đảo ngược
+
+```
+7777777
+ 55555
+  333
+   1
+```
+
+13. Viết chương trình tính ước chung lớn nhất của 2 số tự nhiên
+
+14. Viết chương trình in ra bảng cửu chương
+
+15. Viết chương trình in ziczac
+
+Ví dụ
+
+```
+Nhập vào số zizac: 4
+Nhập số sao trong ziczac: 5
+
+=> output:
+
+    *       *
+   * *     * *
+  *   *   *   *
+ *     * *     *
+*       *       *
+
+Nhập vào số zizac: 3
+Nhập số sao trong ziczac: 5
+
+=> output:
+
+    *       *
+   * *     * 
+  *   *   *
+ *     * * 
+*       *  
+```
+
