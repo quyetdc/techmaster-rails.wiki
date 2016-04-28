@@ -5,9 +5,13 @@ Chào các bạn, trong bài này chúng ta sẽ học về Github, tạo một 
 #### 1. Github basic
 
 Là công cụ quản lý:
+
 → Source code
+
 → Version code
+
 → Lịch sử của dự án thông qua các commits
+
 → Cho phép nhiều người có thể cùng làm trên một dự án từ nhiều địa điểm khác nhau
 
 #### 2. Các bạn đăng kí tài khoản Github ( Nếu chưa có )
