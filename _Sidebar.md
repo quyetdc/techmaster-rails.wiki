@@ -19,6 +19,7 @@
   * [Google Captcha](/quyetdc/techmaster-rails/wiki/Add-Recapcha)
   * [Debug ứng dụng Rails](/quyetdc/techmaster-rails/wiki/Debug ứng dụng Rails)
   * [Tạo ứng dụng mini real time chat](/quyetdc/techmaster-rails/wiki/Real-time-chat-project)
+  * [Deploy dự án sử dụng Phusion Passenger & Nginx](/quyetdc/techmaster-rails/wiki/Deploy-dự-án-sử-dụng-Phusion-Passenger-&-Nginx)
  * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
   * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
