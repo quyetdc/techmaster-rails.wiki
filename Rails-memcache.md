@@ -79,7 +79,7 @@ end
 
 #### 3. Expire Cache
 
-Vậy chuyện gì xảy ra nếu chúng ta tạo mới / update / xóa một task? Trang index tasks sẽ không còn đúng. Lúc này, chúng ta cần update cache
+Vậy chuyện gì xảy ra nếu chúng ta tạo mới / update / xóa một task? Trang index tasks sẽ không còn đúng. Lúc này, chúng ta cần reset cache
 
 ```
 # app/models/task.rb
