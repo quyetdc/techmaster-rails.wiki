@@ -26,7 +26,7 @@ rails generate controller pages home about contact
 
 * Sửa file ``` .css ``` thành ``` .scss ```
 
-* Thay ```background-image: url``` trong file ```.scss``` thành ``` background-image: image-url() ```
+* Thay ```background-image: url``` trong file ```.scss``` thành ``` background: image-url() ```
 
 * Thay đổi thẻ ``` <img> ``` trong file ```.html.erb``` thành ``` <%= image_tag 'some-image' %> ``` để có thể lấy ảnh từ folder images
 
