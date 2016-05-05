@@ -10,19 +10,31 @@ Bạn đang đi xây dựng một ứng dụng để có thể quản lý, theo 
 Bạn có thể xây dựng những models như sau:
 
 * Categories: name:string
-* User: Sử dụng devise
+
+* User: name:string, email:string, password:string
+
 * Income: amount:integer
+
 * Cost: amount:integer
+
 
 **Quan hệ**
 
 Income - Category: n-n 
+
 Cost - Category: n-n 
+
 Category - User: 1-n 
+
+Income - user: 1-n
+
+Cost - user: 1-n
 
 **Luồng xử lý**
 
 * User đăng kí / đăng nhập bằng email hoặc tài khoản Facebook
+* Nếu User đăng kí bằng email sẽ có email hướng dẫn confirm
+* Mọi hoạt động đều yêu cầu đăng nhập
 * User có thể xem danh sách các nguồn thu của cá nhân
 * User có thể xem danh sách các nguồn chi của cá nhân
 * User có thể tạo mới / sửa / xóa Mục cho các  hoạt động của mình.
