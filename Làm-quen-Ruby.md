@@ -105,20 +105,106 @@ def fac(x)
   return x*fac(x-1)
 end
 
-# Class & variables
-class SumNum
+#############################
+#           Class           #
+#############################
+
+# Class definition
+# Methods in Class
+# Initialize Class object
+# Calling Methods in Class
+# Class Inheritance
+# Class Attributes
+# Mixin: Module & Class
+
+class SampleClass
+  # duoc goi khi minh goi .new	
   def initialize(x, y)
-    @x = x
-    @y = y
-  end
-	  
+  	puts 'Welcome Initialize Method'
+  	@x = x
+  	@y = y
+  end	
+
   def sum
-    @x + @y
+  	z = @x + @y
+  	puts z
+  end
+end
+
+# Khoi tao 1 object cua class SampleClass
+# a = SampleClass.new(5, 10)
+# a.sum
+
+class Range
+  attr_accessor :is_valid_or_not
+
+  def initialize(lower_end_point, upper_end_point)
+  	@lower_end_point = lower_end_point
+  	@upper_end_point = upper_end_point		
+
+  	# @is_valid_or_not = nil
+  end
+
+  private
+
+  def is_valid?
+  	if @lower_end_point <= @upper_end_point
+  		self.is_valid_or_not = true
+  	end
+
+  	return self.is_valid_or_not
   end  
 end
 
-p = SumNum.new(3,4)
-p.sum
+
+# module MyRange
+#   def total_numbers(lower_end_point, upper_end_point)
+#   	puts (lower_end_point..upper_end_point).count
+#   end
+# end
+
+class ClosedRange < Range
+  # include MyRange
+
+  def list_numbers
+  	if is_valid?  	  
+  	  puts (@lower_end_point..@upper_end_point).to_a.to_s
+  	else
+  	  puts 'Invalid Range'
+  	end
+  end
+end
+
+closed_range = ClosedRange.new(5, 10)
+closed_range.list_numbers
+
+puts closed_range.is_valid_or_not
+
+closed_range.is_valid_or_not = false
+
+puts closed_range.is_valid_or_not
+
+class OpenRange < Range
+  def list_numbers
+  	if is_valid?  	  
+  	  open_arr = (@lower_end_point..@upper_end_point).to_a
+	  open_arr.delete(@lower_end_point)
+	  open_arr.delete(@upper_end_point)
+	  puts open_arr.to_s
+  	else
+  	  puts 'Invalid Range'
+  	end
+  end
+end
+
+# closed_range.total_numbers(closed_range.lower_end_point, closed_range.upper_end_point)
+
+# open_range = OpenRange.new(5, 10)
+# open_range.list_numbers
+
+# invalid_range = ClosedRange.new(5, 3)
+# puts  invalid_range.is_valid?
+# invalid_range.list_numbers
 ```
 
 ### 4. Một số bài tập cơ bản
