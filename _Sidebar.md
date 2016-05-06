@@ -45,3 +45,4 @@
  * [2nd day - Rails MVC](https://github.com/quyetdc/techmaster-rails/blob/master/documents/RoR_intro.pdf)
  * [Simple pages Application](/quyetdc/techmaster-rails/wiki/Simple-Pages-Application)
  * [Github and Heroku](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Github-&-Heroku-deployment)
+ * [HTML Basic](/quyetdc/techmaster-rails/wiki/HTML-Basic)
