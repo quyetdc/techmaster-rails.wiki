@@ -94,8 +94,29 @@ def self.from_omniauth(auth)
 end
 ```
 
+5. Run resque
 
+* Add ``` require 'resque/tasks' ``` vào ``` Rakefile ```
+* Run
 
+```
+QUEUE=* rake environment resque:work
+```
+
+6. Quản lý Queues và các workers
+
+* Edit file routes
+
+```
+require 'resque/server'
+
+MyApp::Application.routes.draw do
+  # ....
+  mount Resque::Server.new, at: "/resque"
+end
+```
+
+* View ``` /resque ```
 
 
 
