@@ -101,9 +101,27 @@ Chúng ta sẽ thấy miniprofiler thông báo cho chúng ta số lượng query
 
 Chúng ta sẽ sử dụng một câu lệnh ```join``` query để cải thiện performance và số lượng query. Trong ví dụ này, vì số lượng data còn ít, sự thay đổi là chưa nhiều, nhưng nếu số lượng data nhiều hơn thế, thì việc optimize code dựa trên phân tích của ```mini-profiler``` là cần thiết
 
-_Note: includes vs joins_
+_Note:_
+* includes vs joins
 ```
 http://tomdallimore.com/blog/includes-vs-joins-in-rails-when-and-where/
+```
+
+* N+1 queries detection
+```
+https://github.com/flyerhzm/bullet
+
+# development.rb
+
+config.after_initialize do
+  Bullet.enable = true
+  Bullet.alert = true
+  Bullet.bullet_logger = true
+  Bullet.console = true
+#  Bullet.growl = true
+  Bullet.rails_logger = true
+  Bullet.add_footer = true
+end
 ```
 ```
 # projects_controller
