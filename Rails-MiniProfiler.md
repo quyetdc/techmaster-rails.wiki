@@ -101,6 +101,7 @@ Chúng ta sẽ thấy miniprofiler thông báo cho chúng ta số lượng query
 
 Chúng ta sẽ sử dụng một câu lệnh ```join``` query để cải thiện performance và số lượng query. Trong ví dụ này, vì số lượng data còn ít, sự thay đổi là chưa nhiều, nhưng nếu số lượng data nhiều hơn thế, thì việc optimize code dựa trên phân tích của ```mini-profiler``` là cần thiết
 
+_Note: includes vs joins_
 ```
 # projects_controller
 
