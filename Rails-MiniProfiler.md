@@ -103,6 +103,9 @@ Chúng ta sẽ sử dụng một câu lệnh ```join``` query để cải thiệ
 
 _Note: includes vs joins_
 ```
+http://tomdallimore.com/blog/includes-vs-joins-in-rails-when-and-where/
+```
+```
 # projects_controller
 
 def index
