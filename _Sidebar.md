@@ -22,6 +22,7 @@
   * [Deploy dự án sử dụng Phusion Passenger & Nginx](/quyetdc/techmaster-rails/wiki/Deploy-dự-án-sử-dụng-Phusion-Passenger-&-Nginx)
   * [Profiling App](/quyetdc/techmaster-rails/wiki/Rails-MiniProfiler)
   * [Rails Cache](/quyetdc/techmaster-rails/wiki/Rails-memcache)
+  * [Background job - Resque](/quyetdc/techmaster-rails/wiki/Add-resque)
  * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
   * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
