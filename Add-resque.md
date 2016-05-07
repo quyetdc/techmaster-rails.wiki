@@ -36,7 +36,7 @@ repo.async_create_archive('masterbrew')
 
 Bài viết này sẽ add resque vào dự án Wallet App
 
-1. Cài đặt Redis
+####. Cài đặt Redis
 
 ```
 $ wget http://download.redis.io/redis-stable.tar.gz
@@ -45,15 +45,15 @@ $ cd redis-stable
 $ make
 ```
 
-Khởi động redis
+#### Khởi động redis
 
 ```
 $ redis-server
 ```
 
-2. Cài ``` gem 'resque' ``` và ``` bundle install ```
+####. Cài ``` gem 'resque' ``` và ``` bundle install ```
 
-3. Tạo jobs
+####. Tạo jobs
 
 Tạo thư mục ``` jobs ``` trong thư mục ``` appp ```, và tạo file ``` mailer.rb ```
 
@@ -69,7 +69,7 @@ end
 
 ```
 
-4. Gọi Queue
+#### Gọi Queue
 
 Trong ví dụ này, chúng ta sẽ gửi email cho user đăng nhập mới bằng tài khoản Facebook. Chúng ta sẽ gọi queue trong hàm ``` from_omniauth ``` trong ```User``` model
 
@@ -94,7 +94,7 @@ def self.from_omniauth(auth)
 end
 ```
 
-5. Run resque
+#### Run resque
 
 * Add ``` require 'resque/tasks' ``` vào ``` Rakefile ```
 * Run
@@ -103,7 +103,7 @@ end
 QUEUE=* rake environment resque:work
 ```
 
-6. Quản lý Queues và các workers
+#### Quản lý Queues và các workers
 
 * Edit file routes
 
