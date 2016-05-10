@@ -122,3 +122,43 @@ p:nth-child(2) {
 
 #### Box model
 
+![](https://github.com/quyetdc/techmaster-rails/blob/master/images/box_model.png)
+
+#### Position
+
+* ``` position: static ```  ( default ) 
+
+* ``` position: absolute ``` position element với element cha gần nhất có position khác _static_
+
+* ``` position: relative ``` position relative với vị trí của nó, tức là có thể add các thuộc tính như ``` left: 20px; top: 100px ```. Điều này khác với ``` position: static ```
+
+* ``` position: fixed ``` Position element với window, không thay đổi kể cả khi scroll window
+
+#### Float
+
+```
+float: left;
+```
+
+```
+float: right;
+```
+
+=> Xếp các element cạnh nhau tới khi 'hết chỗ'
+
+#### Display
+
+* ``` block ``` 
+ * Hiển thị element : block
+ * Không cho phép các phần tử khác nằm bên cạnh nó
+ * Độ dài của phần tử là 100% màn hình / parent element
+
+* ``` inline-block ```
+ * Hiển thị element : block
+ * Cho phép các phần tử khác nằm bên cạnh nó
+
+* ``` inline ```
+ * Hiển thị element ngay bên cạnh các element khác nếu được
+ * Độ rộng vừa đủ cho element
+
+
