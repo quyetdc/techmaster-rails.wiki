@@ -123,6 +123,7 @@ http://toolbelt.heroku.com
 ```
 - git push heroku master
 - heroku run rake db:migrate
+```
 
 Optional - Để tương tác với dự án trên heroku
 ```
