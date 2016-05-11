@@ -40,11 +40,12 @@
  * [Bài tập Ruby cơ bản (1)](/quyetdc/techmaster-rails/wiki/Bài-tập-Ruby-cơ-bản-(-1-))
 
 **On lab class**
- * [1st day - Ruby part](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
- * [1st day - Rails part](/quyetdc/techmaster-rails/wiki/Làm-quen-Rails)
- * [2nd day - Testing Ruby](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Ruby)
- * [2nd day - Rails MVC](https://github.com/quyetdc/techmaster-rails/blob/master/documents/RoR_intro.pdf)
+ * [Ruby basic](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
+ * [Rails intro](/quyetdc/techmaster-rails/wiki/Làm-quen-Rails)
+ * [Testing Ruby](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Ruby)
+ * [Rails MVC](https://github.com/quyetdc/techmaster-rails/blob/master/documents/RoR_intro.pdf)
  * [Simple pages Application](/quyetdc/techmaster-rails/wiki/Simple-Pages-Application)
  * [Github and Heroku](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Github-&-Heroku-deployment)
  * [HTML Basic](/quyetdc/techmaster-rails/wiki/HTML-Basic)
+ * [CSS basic](/quyetdc/techmaster-rails/wiki/CSS-basic)
  * [Rails Model](/quyetdc/techmaster-rails/wiki/Rails-Model)
