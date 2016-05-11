@@ -22,6 +22,11 @@ Là công cụ quản lý:
 sudo apt-get install git
 ```
 
+Setup git account
+```
+git config --global user.name "Billy Everyteen"
+git config --global user.email "your_email@gmail.com"
+```
 #### 4. Workflow cơ bản
 
 ```
