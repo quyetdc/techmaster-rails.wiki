@@ -105,18 +105,20 @@ http://signup.heroku.com/devcenter
 http://toolbelt.heroku.com
 ```
 
-3. Change Gemfile
+3. Add ssh key lên Heroku
+
+4. Change Gemfile
 
 ```
 - remove sqlite3
 - Add gem 'pg' & gem 'rails_12factor' vào group production
 ```
 
-4. Commit your code using git ( nếu bạn chưa commit )
+5. Commit your code using git ( nếu bạn chưa commit )
 
-5. Link local repository tới Heroku repository theo hướng dẫn của Heroku
+6. Link local repository tới Heroku repository theo hướng dẫn của Heroku
 
-6. Push code của bạn lên Heroku
+7. Push code của bạn lên Heroku
 
 ```
 - heroku create
