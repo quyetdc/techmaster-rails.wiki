@@ -121,9 +121,11 @@ http://toolbelt.heroku.com
 7. Push code của bạn lên Heroku
 
 ```
-- heroku create
 - git push heroku master
 - heroku run rake db:migrate
+
+Optional - Để tương tác với dự án trên heroku
+```
 - heroku run rails console ( để chạy Rails console trên Heroku )
 - heroku restart 
 - heroku logs -t -n 200 ( các tham số là optional, để view logs của app trên heroku)
