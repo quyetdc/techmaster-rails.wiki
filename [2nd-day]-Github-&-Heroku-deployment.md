@@ -33,6 +33,18 @@ Generate SSH key
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 ```
 
+Get SSH key
+
+```
+cat ~/.ssh/id_rsa.pub
+```
+
+Copy ssh key và gán vào github
+
+```
+https://github.com/settings/keys
+```
+
 #### 4. Workflow cơ bản
 
 ```
