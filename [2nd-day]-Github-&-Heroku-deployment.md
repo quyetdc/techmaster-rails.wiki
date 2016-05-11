@@ -27,6 +27,12 @@ Setup git account
 git config --global user.name "Billy Everyteen"
 git config --global user.email "your_email@gmail.com"
 ```
+
+Generate SSH key
+```
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+```
+
 #### 4. Workflow cơ bản
 
 ```
