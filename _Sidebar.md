@@ -47,3 +47,4 @@
  * [Simple pages Application](/quyetdc/techmaster-rails/wiki/Simple-Pages-Application)
  * [Github and Heroku](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Github-&-Heroku-deployment)
  * [HTML Basic](/quyetdc/techmaster-rails/wiki/HTML-Basic)
+ * [Rails Model](/quyetdc/techmaster-rails/wiki/Rails-Model)
