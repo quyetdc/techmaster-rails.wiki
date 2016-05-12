@@ -65,8 +65,10 @@ Arithmetic precedence is in increasing order: '+', '-', '*', '/';
 
 ##### Ví dụ
 
+
 ``` 2 + ( 4 + 3 * 2 + 1 ) / 3 ```
 
+```
 '2' -> postfix_exp = '2'
 
 '+' -> op_stack = ['+']
@@ -96,3 +98,4 @@ Arithmetic precedence is in increasing order: '+', '-', '*', '/';
 =====> op_stack = [ ], 
        postfix_exp = '2 4 3 2 * + + 3 / + '
 
+```
