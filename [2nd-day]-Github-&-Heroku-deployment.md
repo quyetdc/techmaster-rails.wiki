@@ -133,3 +133,16 @@ Optional - Để tương tác với dự án trên heroku
 - heroku restart 
 - heroku logs -t -n 200 ( các tham số là optional, để view logs của app trên heroku)
 ```
+
+_Note_ Nếu heroku bị lỗi assets images, bạn có thể sẽ cần sửa file config cho mỗi trường production
+
+```
+# config/environments/production.rb
+config.assets.compile = true
+```
+
+Nếu vẫn chưa được, bạn hãy chạy lệnh assets production, add everything, và push lại lên Heroku
+
+```
+rake assets:precompile RAILS_ENV=production
+```
