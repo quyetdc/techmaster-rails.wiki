@@ -38,6 +38,7 @@
  * [Ruby exercises](/quyetdc/techmaster-rails/wiki/Ruby-exercises)
  * [Ruby Quizz answers](/quyetdc/techmaster-rails/wiki/Ruby-Quizz-answers)
  * [Bài tập Ruby cơ bản (1)](/quyetdc/techmaster-rails/wiki/Bài-tập-Ruby-cơ-bản-(-1-))
+ * [Stack & Queue](/quyetdc/techmaster-rails/wiki/Stack-&-Queue)
 
 **On lab class**
  * [Ruby basic](/quyetdc/techmaster-rails/wiki/Làm-quen-Ruby)
@@ -46,6 +47,7 @@
  * [Rails MVC](https://github.com/quyetdc/techmaster-rails/blob/master/documents/RoR_intro.pdf)
  * [Simple pages Application](/quyetdc/techmaster-rails/wiki/Simple-Pages-Application)
  * [Github and Heroku](/quyetdc/techmaster-rails/wiki/%5B2nd-day%5D-Github-&-Heroku-deployment)
+ * [Stack & Queue](/quyetdc/techmaster-rails/wiki/Stack-&-Queue)
  * [HTML Basic](/quyetdc/techmaster-rails/wiki/HTML-Basic)
  * [CSS basic](/quyetdc/techmaster-rails/wiki/CSS-basic)
  * [Rails Model](/quyetdc/techmaster-rails/wiki/Rails-Model)
