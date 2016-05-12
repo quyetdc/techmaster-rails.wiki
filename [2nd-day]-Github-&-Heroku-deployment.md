@@ -134,7 +134,7 @@ Optional - Để tương tác với dự án trên heroku
 - heroku logs -t -n 200 ( các tham số là optional, để view logs của app trên heroku)
 ```
 
-_Note_ Nếu heroku bị lỗi assets images, bạn có thể sẽ cần sửa file config cho mỗi trường production
+**_Note_** Nếu heroku bị lỗi assets images, bạn có thể sẽ cần sửa file config cho mỗi trường production
 
 ```
 # config/environments/production.rb
