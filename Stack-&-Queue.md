@@ -32,3 +32,23 @@ Stack có thể implement bằng cách sử dụng Array, Structure, Pointer ho�
 ``` isEmpty() ``` Check xem Stack Empty hay không, khi gọi hàm ``` pop ``` và ``` peek ``` sẽ cần sử dụng hang này để check trạng thái Stack
 
 #### Queue
+
+##### Khái niệm
+
+Queue ( hàng đợi ) là cấu trúc dữ liệu trái ngược với stack, Queue có thể thao tác ở cả hai đầu. Một đầu luôn là đầu insert dữ liệu ( enqueue ), và đầu khác để remove data ( dequeue ). Queue tuân theo nguyên tắc FIFO ( First In First Out ), data item được cho vào trước sẽ được truy xuất trước.
+
+Bạn có thể hình dung Queue như hình vẽ dưới
+
+![](https://github.com/quyetdc/techmaster-rails/blob/master/images/Lectures/stack%26queue/queue_example.jpg)
+
+##### Queue Operations
+
+``` initialize() ```
+
+``` enqueue() ``` Add 1 item vào queue ( append )
+
+``` dequeue() ``` remove and return an item from the queue ( remove first element from array )
+
+``` peek() ``` Lấy phần từ đầu tiên của queue ( array ) nhưng không remove
+
+``` isempty() ``` checks if queue is empty.
