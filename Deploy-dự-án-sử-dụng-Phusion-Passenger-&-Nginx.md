@@ -114,7 +114,7 @@ Các bạn có thể view dự án tại: ```http://0.0.0.0/```
 Để stop dự án, các bạn dùng lệnh
 
 ```
-rvmsudo passenger stop
+rvmsudo passenger stop -e production
 ```
 
 Để xem log dự án, tại thư mục dự án:
