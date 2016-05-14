@@ -66,12 +66,6 @@ root dia_chi_app_cua_ban/public;
 
 Chúng ta có thể thay server_name => localhost và dùng lệnh ```pwd``` để lấy địa chỉ của dự án, và thay vào ``` root dia_chi_app_cua_ban/public; ```
 
-* Start nginx
-```
-sudo service nginx start 
-
-```
-
 Bây giờ bạn có thể khởi động dự án như bình thường với lệnh
 
 ```
