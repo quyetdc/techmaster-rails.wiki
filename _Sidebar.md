@@ -54,3 +54,4 @@
  * [CSS basic](/quyetdc/techmaster-rails/wiki/CSS-basic)
  * [Rails Model](/quyetdc/techmaster-rails/wiki/Rails-Model)
  * [Rails View](/quyetdc/techmaster-rails/wiki/Rails-View)
+ * [Rails Controller](/quyetdc/techmaster-rails/wiki/Rails-Controller)
