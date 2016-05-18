@@ -126,3 +126,96 @@ end
 <% end %>
 
 ```
+
+4. **Parameters**
+
+* Truyền parameters
+
+```
+#1 parse in url
+
+# routes.rb
+get 'users/:id' => "users#show"
+
+→ when request url: users/1
+→ params[:id] = 1
+
+#2 After submitting a form
+Ex:  <%= form_for(@user) do |f| %>
+       ...
+       <%= f.submit %>
+     <% end %>
+
+→ params[:user] = { :name => 'Colin', :email => 'test@example.com'}
+
+#3 Parse parameters in AJAX call
+function(){
+  var request = $http({
+    method: "POST",
+    headers: {'Content-Type': 'application/json'},
+    url: "/users/sign_in.json",
+    data: JSON.stringify({
+      user: {
+        email: 'test@example.com',
+        password: 'password'
+      }
+    })
+  });
+
+  request.success(function(data, status) {
+  });
+
+  request.error(function(data, status) {
+  });
+}
+
+```
+
+* Sử dụng parameters trong controller
+
+```
+class UsersController < ApplicationController
+
+  def create
+    @user = User.new(user_params)
+    respond_to do |format|
+      if @user.save
+        format.html { redirect_to @user, notice: 'User was successfully created.' }
+        format.json { render :show, status: :created, location: @user }
+      else
+        format.html { render :new }
+        format.json { render json: @user.errors, status: :unprocessable_entity }
+      end
+    end
+  end
+
+  private
+
+  # Never trust parameters from the scary internet, only allow the white list through.
+  def user_params
+    params.require(:user).permit(:name, :email, :birthday)
+  end
+end
+
+```
+
+* Call back ``` before_filter ```
+
+Được sử dụng trước khi gọi các action tương ứng được chỉ định.
+
+```
+before_filter :set_book, :except => [:index, :create]
+before_filter :set_books, :only => :index
+
+Example:
+
+class BooksController < ApplicationController
+  before_filter :set_book
+  # def actions here
+  private
+  def set_book
+    @book = Book.where(id: params[:id]).first
+  end
+end
+```
+
