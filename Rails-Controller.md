@@ -74,4 +74,55 @@ get 'books/:id' => 'books#show'
             { id: "btn btn-danger", class: "article", action: 'delete' } %>
 ```
 
+#### Controller Action example
 
+1. Routes **New**
+
+* Chúng ta có thể khai báo routes tới action new qua ``` resources ``` hoặc thủ công
+
+```
+# config/routes.rb
+resources :users
+# or
+get 'users/new' => "users#new"
+```
+
+2. Action **New**
+
+```
+# app/controllers/users_controller.rb
+
+def new
+  @user = User.new
+end
+```
+
+3. **New** View
+
+```
+
+# app/views/users/new.html.erb
+
+<%= form_for(@user) do |f| %>
+  <!-- <div> Messages returned after create </div> -->
+  <div class="field">
+    <%= f.label :name %><br>
+    <%= f.text_field :name %>
+  </div>
+
+  <div class="field">
+    <%= f.label :email %><br>
+    <%= f.text_field :email %>
+  </div>
+
+  <div class="field">
+    <%= f.label :birthday %><br>
+    <%= f.datetime_select :birthday %>
+  </div>
+
+  <div class="actions">
+    <%= f.submit %>
+  </div>
+<% end %>
+
+```
