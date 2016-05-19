@@ -141,6 +141,58 @@ has_and_belongs_to_many
 ```
 
 1. Quan hệ 1-1
+
+* Ví dụ: model ``` User ``` và model ``` Address ```
+
+Không tính tới việc nhiều người thuộc cùng 1 gia đình cùng sử dụng app thì
+
+1 user -> có 1 address
+
+1 address -> thuộc về 1 user
+
+* Như vậy trong bảng ``` addresses ``` sẽ phải có thêm trường ``` user_id:id ``` để biết record đó thuộc về user nào.
+
+* Chúng ta cần tạo thêm 1 file migration mới để tạo references cho address tới user ( hoặc trực tiếp gán user_id:integer cho addresses )
+
+```
+rails generate migration add_user_references_to_addresses user:references
+
+rake db:migrate
+
+```
+
+* Sau đó, chúng ta cần khai báo quan hệ cho các model
+
+```
+# app/models/user.rb
+class User
+  #...
+  has_one :address
+end
+
+# app/models/address.rb
+class Address
+  #...
+  belongs_to :user
+end
+```
+
+* Gán quan hệ trong console / controller
+
+```
+user = User.first
+
+address = Address.create(house_number: 'A12', street: 'Duy Tan', district: 'Cau Giay', city: 'Ha Noi')
+
+address.user = user
+
+# hoặc
+# address.update(user_id: user.id)
+
+# hoặc
+# address = Address.create(house_number: 'A12', street: 'Duy Tan', district: 'Cau Giay', city: 'Ha Noi', user_id: user.id)
+
+```
 2. Quan hệ 1-n
 
  * Tạo quan hệ trong model
