@@ -140,7 +140,7 @@ has_and_belongs_to_many
 
 ```
 
-1. Quan hệ 1-1
+#####. Quan hệ 1-1
 
 * Ví dụ: model ``` User ``` và model ``` Address ```
 
@@ -193,7 +193,7 @@ address.user = user
 # address = Address.create(house_number: 'A12', street: 'Duy Tan', district: 'Cau Giay', city: 'Ha Noi', user_id: user.id)
 
 ```
-2. Quan hệ 1-n
+#####. Quan hệ 1-n
 
  * Tạo quan hệ trong model
 
@@ -225,7 +225,7 @@ address.user = user
  author.books << Book.last
  ```
 
-3. Quan hệ n-n
+#####. Quan hệ n-n
 
 
 Để thực hiện quan hệ n-n trong rails, chúng ta cần tạo ra một model trung gian. ví dụ: ```AuthorBook```
