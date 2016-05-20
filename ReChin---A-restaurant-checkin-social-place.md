@@ -24,6 +24,8 @@
 
 - Khi view 1 restaurant, User có thể check in, sau khi check in, User có thể comment hoặc like nhà hàng.
 
+- Chức năng suggest user 'Ăn gì' dựa trên location và sở thích của user
 
+...
 
 
