@@ -133,6 +133,7 @@ end
   <%= f.submit "Create" %>
 <% end %>
 
+# form with namespace
 <%= form_for [:admin, @banner] do |f| %>
     <%= f.label :name %>
     <%= f.text_field :name %>
