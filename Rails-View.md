@@ -132,4 +132,17 @@ end
   <%= f.text_area :body, size: "60x12" %>
   <%= f.submit "Create" %>
 <% end %>
+
+<%= form_for [:admin, @banner] do |f| %>
+    <%= f.label :name %>
+    <%= f.text_field :name %>
+    <br>
+    <%= f.label :image %>
+    <%= f.text_field :image %>
+    <br>
+    <%= f.label :description %>
+    <%= f.text_area :description %>
+    <br>
+    <%= f.submit %>
+<% end %>
 ```
