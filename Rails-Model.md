@@ -197,9 +197,8 @@ address.user = user
 * Gán quan hệ 1-1 trong view
 
 ```
-collection_select(:post, :author_id, Author.find(:all),
-                  :id, :name,
-                 {:prompt => 'Please select the author of this post'})
+    <%= f.collection_select(:article_id, Article.all, :id, :title, {:prompt => 'Please select the Article of this Banner'})%>
+
 ```
 
 #####. Quan hệ 1-n
