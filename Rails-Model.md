@@ -193,6 +193,15 @@ address.user = user
 # address = Address.create(house_number: 'A12', street: 'Duy Tan', district: 'Cau Giay', city: 'Ha Noi', user_id: user.id)
 
 ```
+
+* Gán quan hệ 1-1 trong view
+
+```
+collection_select(:post, :author_id, Author.find(:all),
+                  :id, :name,
+                 {:prompt => 'Please select the author of this post'})
+```
+
 #####. Quan hệ 1-n
 
  * Tạo quan hệ trong model
