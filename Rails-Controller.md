@@ -72,6 +72,13 @@ get 'books/:id' => 'books#show'
 <%= link_to "Delete Article",
             { controller: "articles", action: "destroy", id: @article.id },
             { id: "btn btn-danger", class: "article", action: 'delete' } %>
+
+
+          <%= link_to admin_banner_path(banner),
+                      method: :delete,
+                      data: { confirm: 'Are you sure?' } do %>
+            <button class="btn btn-danger">Destroy</button>
+          <% end %>
 ```
 
 #### Controller Action example
