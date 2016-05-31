@@ -37,6 +37,12 @@ rvm gemset use rails5.0 --default
 gem 'rails', github: 'rails/rails', branch: '5-0-stable'
 ```
 
+- Install gem bundler
+
+```
+gem install bundler
+```
+
 - ```bundle install```
 
 - Update rails 4 -> 5
