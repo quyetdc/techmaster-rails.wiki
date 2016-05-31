@@ -28,6 +28,7 @@
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
   * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
   * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
+  * [Ugrade Rails 4 -> 5](/quyetdc/techmaster-rails/wiki/Upgrade-Rails-4-to-Rails-5)
 
  * Ví online
   * [Quản lý User sử dụng Devise và Facebook](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
