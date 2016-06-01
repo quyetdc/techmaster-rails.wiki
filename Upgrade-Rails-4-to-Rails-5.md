@@ -22,16 +22,6 @@ update:  --no-rdoc --no-ri
 $ rvm install 2.3.0
 ```
 
-- Tạo gemset riêng cho rails 5.0 và ruby 2.3.0
-
-```
-rvm use ruby-2.3.0@rails5.0 --create
-
-rvm gemset list
-
-rvm gemset use rails5.0 --default
-```
-
 - Update Gem Rails từ github 
 
 ```
