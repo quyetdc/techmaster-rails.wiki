@@ -35,6 +35,10 @@ rvm gemset use rails5.0 --default
 - Update Gem Rails từ github 
 
 ```
+# GEmfile
+
+ruby '2.3.0'
+
 gem 'rails', github: 'rails/rails', branch: '5-0-stable'
 ```
 
