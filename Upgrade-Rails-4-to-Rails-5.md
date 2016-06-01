@@ -8,6 +8,7 @@ Rails 5 sử dụng Ruby >= 2.2, trong bài này mình sử dụng ruby 2.3.0
 - Config gem file để khi install gem mới không install document của nó
 
 ```
+sudo gedit ~/.gemrc
 
 #~/.gemrc
 
