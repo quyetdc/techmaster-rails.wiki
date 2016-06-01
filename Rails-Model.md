@@ -311,7 +311,7 @@ i = Income.create(amount: '1000')
 c.incomes << i
 ```
 
-* **Gán quan hệ trong Views**
+###### **Gán quan hệ trong Views**
 
 Để có thể gán các mối quan hệ trong ```views```, để khi bạn tạo mới, hoặc edit một record nào đó, ví dụ ``` Category ```, bạn có thể sử dụng [collection_check_boxes](http://apidock.com/rails/v4.0.2/ActionView/Helpers/FormOptionsHelper/collection_check_boxes)
 
