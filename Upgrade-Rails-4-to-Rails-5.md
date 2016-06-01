@@ -43,7 +43,7 @@ gem install bundler
 - Update rails 4 -> 5
 
 ```
-rails rails:update ( take care what need to be replaced )
+rails rails:update ( take care what need to be replaced, cần giữ lại file routes và file config/initializers/assets.rb )
 ```
 
 - Trong Rails 5, các câu lệnh ``` rake ``` sẽ được thay bằng ``` rails ```
