@@ -239,3 +239,72 @@ Khi bạn redirect từ Facebook về app, url của bạn sẽ có một số k
 ```
 
 ####6. Phân quyền cho user
+
+6.1 Add Gems
+
+```
+gem 'cancancan'
+gem 'rolify'
+```
+
+6.2 Create the Ability class từ thư viện CanCanCan
+```
+# rails generate cancan:ability
+```
+
+6.3 Create the Role class from rolify
+
+```
+rails generate rolify Role User
+```
+
+6.4 ``` rails db:migrate ```
+
+6.5 Edit the Ability model class:
+
+```
+if user.has_role? :admin
+  can :manage, :all
+else
+  can :read, :all
+end
+```
+
+Chúng ta có một số method để sử dụng:
+
+```
+user = User.first
+user.add_role :admin
+user.has_role? :amin
+
+user.can :mange, :all
+```
+
+6.6 Validates admin
+
+```
+# class AdminController
+
+  before_filter :authenticate_admin!
+
+  private
+
+  def authenticate_admin!
+    return redirect_to new_user_session_path unless current_user
+    sign_out(current_user) && (redirect_to new_user_session_path) unless current_user.has_role? :admin
+  end
+```
+
+6.7 Redirect admin user tới trang admin sau khi sign in
+
+```
+# class ApplicationController
+
+  def after_sign_in_path_for(resource)
+    if resource.has_role? :admin
+      admin_root_path
+    else
+      super
+    end
+  end
+```
