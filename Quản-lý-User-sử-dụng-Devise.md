@@ -275,7 +275,7 @@ Chúng ta có một số method để sử dụng:
 ```
 user = User.first
 user.add_role :admin
-user.has_role? :amin
+user.has_role? :admin
 
 user.can :mange, :all
 ```
