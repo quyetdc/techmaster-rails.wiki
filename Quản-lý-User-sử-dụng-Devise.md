@@ -277,7 +277,6 @@ user = User.first
 user.add_role :admin
 user.has_role? :admin
 
-user.can? :manage, :all
 ```
 
 6.6 Validates admin
