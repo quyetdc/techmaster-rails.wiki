@@ -92,3 +92,10 @@ $("#js-btn-add-to-wishlist").click(function(){
       });
   })
 ```
+
+Another way of adding Ajax: Add Comment using Ajax
+
+```
+https://github.com/quyetdc/techmaster-rails/commit/44459d8cc491b23548235a0ce427563c7dbb2757
+
+```
