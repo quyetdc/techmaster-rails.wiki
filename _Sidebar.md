@@ -25,13 +25,9 @@
   * [Rails Cache](/quyetdc/techmaster-rails/wiki/Rails-memcache)
   * [Background job - Resque](/quyetdc/techmaster-rails/wiki/Add-resque)
   * [Ugrade Rails 4 -> 5](/quyetdc/techmaster-rails/wiki/Upgrade-Rails-4-to-Rails-5)
-
- * Bookstore
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
   * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
   * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
-
- * Ví online
   * [Quản lý User sử dụng Devise](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
   * [Tạo HighchartJS](/quyetdc/techmaster-rails/wiki/Sử-dụng-Lazy-Highchartjs)
 
