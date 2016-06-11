@@ -181,24 +181,64 @@ sudo -u postgres psql
 
 # Install Passenger
 
-rvmsudo passenger-install-nginx-module
-
-apt-get install libcurl4-openssl-dev
-
-# create swap ram
-dd if=/dev/zero of=/swap bs=1M count=1024
-
-mkswap /swap
-
-swapon /swap
-
+We can comment passenger gem and use passenger standalone
+```
+sudo apt-get install nginx-extras passenger
+```
 
 # Configure nginx
 
-nano /opt/nginx/conf/nginx.conf
+```
+nano /etc/nginx/nginx.conf
+```
+-> change name of user, decrease worker process, uncomment phusion passenger block
 
-# as above
+```
+nano /etc/nginx/sites-enabled/default
+```
+Add this content
 
+```
+map $http_upgrade $connection_upgrade {
+        default upgrade;
+        ''      close;
+    }
+
+server {
+        listen 80; # this should be 80, always
+        passenger_enabled on;
+        # server_name www.foo.com;
+        server_name 128.199.244.68 # this should be domain or adreess
+
+        # Tells Nginx to serve static assets from this directory.
+        root ~/cooking-oil/public;
+
+        location / {
+            # Tells Nginx to forward all requests for www.foo.com
+            # to the Passenger Standalone instance listening on port 4000.
+            proxy_pass http://127.0.0.1:8080; # this should be port of passenger
+
+            # These are "magic" Nginx configuration options that
+            # should be present in order to make the reverse proxying
+            # work properly. Also contains some options that make WebSockets
+            # work properly with Passenger Standalone. Please learn more at
+            # http://nginx.org/en/docs/http/ngx_http_proxy_module.html
+            proxy_http_version 1.1;
+            proxy_set_header Host $http_host;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection $connection_upgrade;
+            proxy_buffering off;
+        }
+    }
+
+
+```
+
+# Start passenger
+
+```
+passenger start -d -e production -p 8080
+```
 
 # Add namecheap
 
