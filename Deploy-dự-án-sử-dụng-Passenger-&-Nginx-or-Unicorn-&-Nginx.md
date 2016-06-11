@@ -177,7 +177,7 @@ rails db:create db:migrate RAILS_ENV=production
 sudo -u postgres psql
   # update password for postgres user
   ALTER USER "user_name" WITH PASSWORD 'new_password';
-
+```
 
 # Install Passenger
 
