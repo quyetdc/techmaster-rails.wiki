@@ -126,3 +126,56 @@ tail -f -n 200 log/production.log
 DONE.
 
 Good luck!
+
+==================
+Some commands which I used to deployed to Digital Ocean new Ubuntu 14.04
+
+```
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+sudo apt-get install curl
+
+\curl -sSL https://get.rvm.io | bash -s stable
+
+source /usr/local/rvm/scripts/rvm
+
+rvm requirements
+
+rvm install 2.3
+
+gem install bundler
+
+
+# Install git and ssh key
+apt-get install git
+
+ssh-keygen -t rsa -b 4096 -C "quyetdc@digitalocean.com"
+
+cat ~/.ssh/id_rsa.pub
+
+git clone git@github.com:quyetdc/blabala...
+
+
+# Install PG
+
+apt-get install libpq-dev
+
+apt-get install nodejs
+
+touch /etc/apt/sources.list.d/pgdg.list
+  # add this line
+  deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
+
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc |   sudo apt-key add -
+
+sudo apt-get update
+
+apt-get install postgresql-9.4
+
+rails db:create db:migrate RAILS_ENV=production
+
+sudo -u postgres psql
+
+
+
+```
