@@ -200,7 +200,12 @@ nano /opt/nginx/conf/nginx.conf
 # as above
 
 
+# Add namecheap
 
+# namecheap
+* A record --- * ---- IP adress
+
+# add domain on digital ocean for the droplet
  
   
 
