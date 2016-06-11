@@ -218,3 +218,8 @@ nano /opt/nginx/conf/nginx.conf
 For Unicorn & Nginx
 
 https://github.com/quyetdc/unicorn-nginx-sample
+
+----
+
+sudo kill $(cat /opt/nginx/logs/nginx.pid)
+/opt/nginx/sbin/nginx
