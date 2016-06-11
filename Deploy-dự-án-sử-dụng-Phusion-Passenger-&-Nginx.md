@@ -175,7 +175,34 @@ apt-get install postgresql-9.4
 rails db:create db:migrate RAILS_ENV=production
 
 sudo -u postgres psql
+  # update password for postgres user
+  ALTER USER "user_name" WITH PASSWORD 'new_password';
 
+
+# Install Passenger
+
+rvmsudo passenger-install-nginx-module
+
+apt-get install libcurl4-openssl-dev
+
+# create swap ram
+dd if=/dev/zero of=/swap bs=1M count=1024
+
+mkswap /swap
+
+swapon /swap
+
+
+# Configure nginx
+
+nano /opt/nginx/conf/nginx.conf
+
+# as above
+
+
+
+ 
+  
 
 
 ```
