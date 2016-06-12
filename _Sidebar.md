@@ -20,7 +20,7 @@
   * [Google Captcha](/quyetdc/techmaster-rails/wiki/Add-Recapcha)
   * [Debug ứng dụng Rails](/quyetdc/techmaster-rails/wiki/Debug ứng dụng Rails)
   * [Tạo ứng dụng mini real time chat](/quyetdc/techmaster-rails/wiki/Real-time-chat-project)
-  * [Deploy dự án sử dụng Phusion Passenger & Nginx](/quyetdc/techmaster-rails/wiki/Deploy-dự-án-sử-dụng-Phusion-Passenger-&-Nginx)
+  * [Deploy dự án sử dụng Phusion Passenger & Nginx](/quyetdc/techmaster-rails/wiki/Deploy-dự-án-sử-dụng-Passenger-&-Nginx-or-Unicorn-&-Nginx)
   * [Profiling App](/quyetdc/techmaster-rails/wiki/Rails-MiniProfiler)
   * [Rails Cache](/quyetdc/techmaster-rails/wiki/Rails-memcache)
   * [Background job - Resque](/quyetdc/techmaster-rails/wiki/Add-resque)
