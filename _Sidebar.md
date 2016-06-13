@@ -3,6 +3,7 @@
  * [Ví Online](/quyetdc/techmaster-rails/wiki/Yêu-cầu-của-dự-án-Ví-Online)
  * [Load CSV](/quyetdc/techmaster-rails/wiki/Load-CSV)
  * [REchin - Restaurant checking network](/quyetdc/techmaster-rails/wiki/ReChin---A-restaurant-checkin-social-place)
+ * [Restaurant Management](/quyetdc/techmaster-rails/wiki/Restaurant-Management)
 
 **2. Technical notes**
 
