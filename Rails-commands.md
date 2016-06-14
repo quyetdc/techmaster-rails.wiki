@@ -11,3 +11,12 @@ ví dụ:
 ``` rails generate scaffold Category name:string ```
 
 
+**2. Undoing things**
+`$ rails generate model/controller/scaffold/... SamplePage home help`
+`# undo:`
+`$ rails destroy model/controller/scaffold/... SamplePage`
+`$ rake db:migrate`
+`# undo:`
+`$ rake db:rollback`
+`# undo all to beginning`
+`$ bundle exec rake db:migrate VERSION=0`
