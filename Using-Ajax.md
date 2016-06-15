@@ -93,9 +93,128 @@ $("#js-btn-add-to-wishlist").click(function(){
   })
 ```
 
-Another way of adding Ajax: Add Comment using Ajax
+#### Another way of adding Ajax: Add Comment using Ajax
 
 ```
 https://github.com/quyetdc/techmaster-rails/commit/44459d8cc491b23548235a0ce427563c7dbb2757
 
+```
+
+* Generate comment resource
+
+* Add association: ``` 1 - n ``` for comment, restaurant, ``` 1 - n ``` for user
+
+* List comment in restaurant view
+
+```
+# restaurant controller
+def show
+  # ... 
+  @comments = @restaurant.comments 
+end
+```
+
+```
+# views/restaurants/show
+
+<%= render :partial => 'comments/comment', :collection => @comments, :as => :comment %>
+```
+
+```
+# views/comments/_comment
+
+  <div class="item">
+    <div class="row">
+      <div class="col-md-2">
+        <div class="col-md-10 col-md-offset-1">
+          <%= image_tag 'sample-restaurant-img.jpg', class: "img img-responsive img-rounded" %>
+        </div>
+      </div>
+
+      <div class="col-md-10">
+        <%= comment.content %>
+      </div>
+    </div>
+  </div>
+
+```
+
+* Create comment
+
+```
+# controllers/comments
+
+#...
+  def create
+    @comment = Comment.new(comment_params)
+
+    if @comment.save
+      render partial: 'comments/comment', locals: { comment: @comment }, layout: false, status: :created
+    else
+      render :js => "alert('error saving comment');"
+    end
+  end
+
+  private
+
+  def comment_params
+    params.require(:comment).permit(:content, :restaurant_id)
+  end
+```
+
+```
+# routes
+resources :comments, :only => [:create, :destroy]
+```
+
+```
+# views/comments/_form
+
+<div class="comment-form">
+
+    <%= form_for(comment, remote: true) do |f| %>
+      <%= f.text_area :content, class: "form-control", rows: 5 %>
+      <%= f.hidden_field :restaurant_id, value: restaurant.id %>
+      <br>
+      <%= f.submit 'Submit', class: "btn btn-success pull-right" %>
+    <% end %>
+
+</div>
+```
+
+```
+# views/restaurants/show
+
+<%= render :partial => 'comments/form', :locals => { :comment => @new_comment, restaurant: @restaurant } %>
+```
+
+```
+# controllers/restaurants
+
+def show
+  # ...
+  #  @new_comment = Comment.new
+end
+```
+
+* Bắt sự kiện khi submit tạo comment thành công -> render ``` _comment ``` lên list comment
+Có thể sử dụng ``` app/views/comment.js.erb ``` và truyền biến ``` @comment ``` vào đó, 
+hoặc render view và bắt sự kiện để render view đó ( better ) như dưới đây
+
+```
+# app/assets/javascripts/comments.js
+jQuery(function() {
+    $(".comment-form")
+        .on(
+        "ajax:beforeSend", function (evt, xhr, settings) {
+            return $(this).find('textarea').attr('disabled', 'disabled');
+        }
+    )
+        .on(
+        "ajax:success", function (evt, data, status, xhr) {
+            $(this).find('textarea').removeAttr('disabled', 'disabled').val('');
+            return $(".restaurant-comments-list").append(xhr.responseText);
+        }
+    );
+});
 ```
