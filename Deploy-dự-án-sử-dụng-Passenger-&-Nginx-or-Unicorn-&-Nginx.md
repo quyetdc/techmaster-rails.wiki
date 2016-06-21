@@ -183,6 +183,10 @@ sudo -u postgres psql
 
 We can comment passenger gem and use passenger standalone
 ```
+https://www.phusionpassenger.com/library/install/nginx/install/oss/trusty/
+```
+
+```
 sudo apt-get install nginx-extras passenger
 ```
 
