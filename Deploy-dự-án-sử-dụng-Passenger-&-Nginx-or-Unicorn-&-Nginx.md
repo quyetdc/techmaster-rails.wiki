@@ -267,3 +267,66 @@ https://github.com/quyetdc/unicorn-nginx-sample
 
 sudo kill $(cat /opt/nginx/logs/nginx.pid)
 /opt/nginx/sbin/nginx
+
+# Using Free SSL with LetsEncrypt
+**require: Ứng dụng đã chạy thành công trên Nginx + Passenger ở cổng 80 (nginx-extra, k phải là dùng gem passenger).**
+
+1. Get SSL cho domain.
+* Clone the LetsEncrypt repo
+`sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt`
+* Generate a certificate
+`cd /opt/letsencrypt`
+`./letsencrypt-auto certonly -a webroot --webroot-path=<đường dẫn đến app/public> -d domain.của.bạn`
+_Nó sẽ hỏi mấy cái về email, và yêu cầu đồng ý điều khoản,..._
+
+2. Chỉnh sửa cấu hình nginx.
+
+```
+server {
+        listen 443 ssl;
+        listen [::]:443 ssl ipv6only=on;
+        passenger_enabled on;
+
+        server_name  domain.cua.ban;
+        location / {
+                 proxy_set_header X-Forwarded-Proto $scheme;
+                 proxy_pass http://127.0.0.1:CONG_CHAY_RAILS_APP;
+                 proxy_http_version 1.1;
+                 proxy_set_header Upgrade $http_upgrade;
+                 proxy_set_header Connection $connection_upgrade;
+                 proxy_set_header Host $http_host;
+                 proxy_buffering off;
+        }
+        ssl_certificate /etc/letsencrypt/live/domain.cua.ban/fullchain.pem;
+        ssl_certificate_key /etc/letsencrypt/live/domain.cua.ban/privkey.pem;
+    }
+```
+
+_Tiến hành reload config và chạy lại server_:
+`sudo nginx -t && sudo nginx -s reload`
+`sudo service nginx restart`
+Vô https://domain.cua.ban thành công tức là đã được rùi. Tiếp theo ta cấu hình cho app chỉ chạy ở https:// thôi
+
+Sửa file nginx/sites-enabled/default
+`sudo vi /etc/nginx/sites-enabled/default`
+Sửa đoạn config cho port 80 thành:
+
+```
+server {
+        listen 80;
+        listen [::]:80;
+
+        server_name domain.cua.ban
+        return 301 https://domain.cua.ban$request_uri;
+}
+```
+`sudo nginx -t && sudo nginx -s reload`
+3. Config rails app to only accept SSL:
+`sudo vi duong_dan_den_app/config/environments/production.rb`
+thêm dòng:
+`config.force_ssl = true`
+
+4. Restart passenger và nginx. Mọi thứ đã xong :D
+5. Tự gia hạn SSl.
+Với SSl này, sẽ tự hết hạn sau 3 tháng, vì vậy chúng ta nên renew 2 tháng 1 lần. rất may là có thể tạo job cho nó tự chạy :D
+---to be continue--
