@@ -128,6 +128,10 @@ DONE.
 Good luck!
 
 ==================
+
+
+
+
 Some commands which I used to deployed to Digital Ocean new Ubuntu 14.04
 
 ```
@@ -178,6 +182,14 @@ sudo -u postgres psql
   # update password for postgres user
   ALTER USER "user_name" WITH PASSWORD 'new_password';
 ```
+
+# Working in LAN
+see my gist
+
+# Install Mysql
+sudo apt-get install mysql-server mysql-client libmysqlclient-dev
+gem install mysql2
+
 
 # Install Passenger
 
