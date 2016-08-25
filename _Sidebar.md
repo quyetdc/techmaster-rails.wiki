@@ -6,7 +6,7 @@
  * [Restaurant Management](/quyetdc/techmaster-rails/wiki/Restaurant-Management)
  * [Personal Health Care](/quyetdc/techmaster-rails/wiki/Personal-Health-Care)
  * [Expert Data - on class practice](/quyetdc/techmaster-rails/wiki/Expert-Data)
-
+ * [LMS](/quyetdc/techmaster-rails/wiki/LMS-requirement)
 **2. Technical notes**
 
  * General
