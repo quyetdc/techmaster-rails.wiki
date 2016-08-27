@@ -75,3 +75,22 @@ config.assets.precompile += %w(*.png *.jpg *.jpeg *.gif)
 
 ```
 
+- Add fonts heroku
+
++ Add fonts -> app/assets/fonts
++ Add this to assets configuration
+Rails.application.config.assets.precompile << /\.(?:svg|eot|woff|ttf)$/
+
++ Add this to your application.scss
+```
+
+@font-face {
+  font-family: "Atlassian Icons";
+  src: font-url( asset-path("atlassian-icons.eot") );
+  src: font-url( asset-path("atlassian-icons.woff") ) format("woff"),
+  font-url( asset-path("atlassian-icons.ttf") ) format("truetype"),
+  font-url( asset-path("atlassian-icons.svg") ) format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+```
