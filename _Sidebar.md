@@ -3,8 +3,6 @@
  * [Ví Online](/quyetdc/techmaster-rails/wiki/Yêu-cầu-của-dự-án-Ví-Online)
  * [Load CSV](/quyetdc/techmaster-rails/wiki/Load-CSV)
  * [REchin - Restaurant checking network](/quyetdc/techmaster-rails/wiki/ReChin---A-restaurant-checkin-social-place)
- * [Restaurant Management](/quyetdc/techmaster-rails/wiki/Restaurant-Management)
- * [Personal Health Care](/quyetdc/techmaster-rails/wiki/Personal-Health-Care)
  * [Expert Data - on class practice](/quyetdc/techmaster-rails/wiki/Expert-Data)
  * [LMS](/quyetdc/techmaster-rails/wiki/LMS-requirement)
 
