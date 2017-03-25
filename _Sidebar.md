@@ -5,6 +5,8 @@
  * [REchin - Restaurant checking network](/quyetdc/techmaster-rails/wiki/ReChin---A-restaurant-checkin-social-place)
  * [Expert Data - on class practice](/quyetdc/techmaster-rails/wiki/Expert-Data)
  * [LMS](/quyetdc/techmaster-rails/wiki/LMS-requirement)
+ * [Smart dictionary](/quyetdc/techmaster-rails/wiki/Smart-dictionary)
+
 
 **2. Technical notes**
 
