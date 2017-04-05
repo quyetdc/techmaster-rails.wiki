@@ -32,7 +32,7 @@
   * [Auto complete search](/quyetdc/techmaster-rails/wiki/Auto-Complete-Search)
   * [Send mail using Sendgrid](/quyetdc/techmaster-rails/wiki/Sending-Email)
   * [Using Ajax](/quyetdc/techmaster-rails/wiki/Using-Ajax)
-  * [Quản lý User sử dụng Devise](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
+  * [Quản lý User: Devise - Facebook - Role ](/quyetdc/techmaster-rails/wiki/Quản-lý-User-sử-dụng-Devise)  
   * [Tạo HighchartJS](/quyetdc/techmaster-rails/wiki/Sử-dụng-Lazy-Highchartjs)
 
 **3. Ruby**
