@@ -1,4 +1,4 @@
-# Welcome to the bookstore-2016 wiki!
+# Welcome to the Rails on Techmaster wiki!
 
 ### Description
 
