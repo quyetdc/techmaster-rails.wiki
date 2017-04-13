@@ -154,7 +154,7 @@ Sample html file
 
 Chọn 1 trong các add-on: ``` SearchBox ```, ``` Bonsai ```, hoặc ``` Elastic Cloud ```.
 
-*Be careful, you might be charged*
+**Be careful, you might be charged**
 
 ```
 # SearchBox
