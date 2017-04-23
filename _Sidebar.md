@@ -22,7 +22,6 @@
   * [Pagination](/quyetdc/techmaster-rails/wiki/Pagination)
   * [Image Uploading](/quyetdc/techmaster-rails/wiki/Upload-Image)
   * [Google Captcha](/quyetdc/techmaster-rails/wiki/Add-Recapcha)
-  * [Debug ứng dụng Rails](/quyetdc/techmaster-rails/wiki/Debug ứng dụng Rails)
   * [Tạo ứng dụng mini real time chat](/quyetdc/techmaster-rails/wiki/Real-time-chat-project)
   * [Deploy dự án sử dụng Phusion Passenger & Nginx](/quyetdc/techmaster-rails/wiki/Deploy-dự-án-sử-dụng-Passenger-&-Nginx-or-Unicorn-&-Nginx)
   *  [Deploy dự án sử dụng Puma + Nginx](/quyetdc/techmaster-rails/wiki/Deploy-dự-án-sử-dụng-Puma---Nginx)
