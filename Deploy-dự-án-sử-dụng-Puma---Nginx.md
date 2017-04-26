@@ -106,3 +106,7 @@ sudo kill -9 port_number_1 port_number_2
 
 ```
 
+* You can check log of nginx at
+```
+/var/log/nginx/error.log
+```
