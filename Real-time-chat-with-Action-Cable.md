@@ -52,7 +52,7 @@ class MessagesController < ApplicationController
   before_action :authenticate_user
 
   def index
-    @messages = Message.for_display
+    @messages = Message.order(:created_at).last(50)
     @message  = @current_user.messages.build
   end
 end
