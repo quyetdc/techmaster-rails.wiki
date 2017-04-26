@@ -93,7 +93,7 @@ http {
 ```
 
 * 3.2: Configure nginx to listen on the same socket with puma 
- `sudo gedit /etc/nginx/site-enables/default`
+ `sudo gedit /etc/nginx/sites-enabled/default`
 
 ```
 upstream my_app {
@@ -132,7 +132,7 @@ server {
 
 ```
 sudo rm /etc/nginx/nginx.conf~
-sudo rm /etc/nginx/site-enables/default~
+sudo rm /etc/nginx/sites-enabled/default~
 ```
 
 * step 4: Run Puma
