@@ -30,8 +30,8 @@ $ sudo apt-get install nginx
 ```
 
 * step 3: Configure `nginx.conf` 
-* 3.1 to use your user
- `sudo vi /etc/nginx/nginx.config`
+ * 3.1 * to use your user
+ `sudo gedit /etc/nginx/nginx.conf`
 ```
 user colin;
 worker_processes auto;
@@ -127,6 +127,12 @@ server {
      proxy_set_header Connection "upgrade";
   }
 }
+```
+ * 3.3 remove redundant files caused by gedit
+
+```
+sudo rm /etc/nginx/nginx.conf~
+sudo rm /etc/nginx/site-enables/default~
 ```
 
 * step 4: Run Puma
