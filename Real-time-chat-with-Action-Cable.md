@@ -6,6 +6,10 @@ Có 2 phương pháp để mình tạo một ứng dụng chat room
 - Sử dụng `websocket`: ý tưởng là tạo một connect liên tục, cho phép tương tác 2 chiều giữa client và server. Client ngay khi có thay đổi sẽ thông báo cho server biết, và server sẽ gửi thông điệp đó cho các client khác đang cùng chung một kênh với client này.
 -> Ưu điểm: gần như real time, tính đồng bộ và thống nhất cao.
 
+**RAILS** sử dụng **actioncable** để thực hiện công việc này. Defaul thì với môi trường development, Rails sử dụng `async` để communicate giữa client & server, còn production là `redis`
+
+![](https://softcover.s3.amazonaws.com/636/learn_enough_action_cable/images/figures/redis_messages.png)
+
 ### Implement a chat room
 
 #### General Ideas
