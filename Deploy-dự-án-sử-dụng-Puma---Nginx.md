@@ -29,7 +29,7 @@ port        ENV.fetch("PORT") { 3001 }
 $ sudo apt-get install nginx
 ```
 
-* step 3: Configure nginx to listen on the same socket with puma
+* step 3: Configure nginx to listen on the same socket with puma in `/etc/nginx/site-enables/default`
 
 ```
 upstream my_app {
