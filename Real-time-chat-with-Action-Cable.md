@@ -28,7 +28,7 @@ Có 2 phương pháp để mình tạo một ứng dụng chat room
 ```
 rails g model message content:text user:references
 ```
-And add associations `1-n` to `User`
+And add associations `1-n` to `User` and `Message`
 
  - Step 2: Create a route for channel and add resources for messages
 ```
